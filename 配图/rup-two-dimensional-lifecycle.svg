@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="514" viewBox="0 0 880 514" role="img" aria-labelledby="title description">
+  <title id="title">RUP 二维生命周期与工作流</title>
+  <desc id="description">横轴按先启、精化、构建、产品化排列，各阶段含若干次迭代。纵轴列出六个过程工作流和三个支持工作流，波形高度表示各时间点的工作投入强度。</desc>
+  <style>
+    text { font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif; fill: #172b3e; }
+    .heading { font-size: 18px; font-weight: 700; }
+    .label { font-size: 16px; }
+    .iteration { font-size: 15px; text-anchor: middle; }
+    .grid { fill: none; stroke: #d1dce5; }
+    .process { fill: #79b2dd; fill-opacity: .72; stroke: #286497; stroke-width: 1.4; }
+    .support { fill: #7bbca5; fill-opacity: .72; stroke: #2a735e; stroke-width: 1.4; }
+  </style>
+  <rect x="1" y="1" width="878" height="512" rx="12" fill="#fff" stroke="#c8d5e0"/>
+  <text x="23" y="35" class="heading">纵轴 · 核心工作流</text>
+  <text x="220" y="35" class="heading">横轴 · 时间</text>
+  <path d="M339 29 H851 M842 24 L851 29 L842 34" fill="none" stroke="#425c73" stroke-width="1.5"/>
+
+  <rect x="220" y="54" width="633" height="39" rx="5" fill="#e5eef9"/>
+  <g class="heading" text-anchor="middle">
+    <text x="278" y="80">先启</text>
+    <text x="419" y="80">精化</text>
+    <text x="624" y="80">构建</text>
+    <text x="800" y="80">产品化</text>
+  </g>
+
+  <rect x="20" y="102" width="833" height="204" fill="#f0f7fd"/>
+  <rect x="20" y="314" width="833" height="102" fill="#edf7f3"/>
+  <path class="grid" d="M20 136 H853 M20 170 H853 M20 204 H853 M20 238 H853 M20 272 H853 M20 306 H853 M20 348 H853 M20 382 H853 M20 416 H853"/>
+  <path class="grid" d="M419 102 V451 M583 102 V451 M665 102 V451 M800 102 V451" stroke-dasharray="4 5"/>
+  <path d="M220 54 V451 M337 54 V451 M501 54 V451 M747 54 V451 M853 54 V451" fill="none" stroke="#859caf"/>
+
+  <g class="label">
+    <text x="32" y="125">业务建模</text>
+    <text x="32" y="159">需求</text>
+    <text x="32" y="193">分析设计</text>
+    <text x="32" y="227">实现</text>
+    <text x="32" y="261">测试</text>
+    <text x="32" y="295">部署</text>
+    <text x="32" y="337">配置和变更管理</text>
+    <text x="32" y="371">项目管理</text>
+    <text x="32" y="405">环境</text>
+  </g>
+
+  <g class="process">
+    <path d="M226 136 C251 132 263 109 291 109 S334 118 365 122 S439 132 487 132 S639 135 765 136 Z"/>
+    <path d="M226 170 C253 163 281 143 310 143 S356 157 396 159 S454 151 479 155 S523 164 553 159 S637 163 679 166 S742 170 784 170 Z"/>
+    <path d="M245 204 C287 202 317 193 344 183 S405 176 434 187 S465 196 500 185 S540 183 563 194 S596 199 618 191 S676 194 712 200 S762 204 802 204 Z"/>
+    <path d="M254 238 C298 237 337 234 367 231 S417 221 456 220 S507 221 539 214 S603 215 639 213 S681 219 704 231 S733 234 757 229 S800 237 830 238 Z"/>
+    <path d="M246 272 C349 272 373 265 407 268 S442 271 464 266 S505 268 535 265 S563 270 585 262 S617 267 644 257 S677 245 707 253 S760 266 827 272 Z"/>
+    <path d="M398 306 C466 305 485 299 529 301 S607 301 643 298 S704 282 738 279 S783 287 796 306 Z"/>
+  </g>
+  <g class="support">
+    <path d="M250 348 C310 344 352 345 400 342 S496 340 544 335 S650 328 698 330 S784 332 830 337 L848 348 Z"/>
+    <path d="M226 382 C247 379 260 371 285 372 S317 372 329 378 S360 369 383 372 S411 384 426 374 S464 370 482 377 S518 373 538 375 S577 381 602 373 S643 372 665 377 S706 375 723 371 S745 376 758 367 S778 377 795 375 S829 369 844 382 Z"/>
+    <path d="M226 416 C253 408 279 414 308 414 S328 416 338 408 S378 413 412 413 S449 417 461 409 S505 414 536 414 S620 416 661 415 S691 409 720 410 S751 415 786 415 S822 417 848 416 Z"/>
+  </g>
+
+  <text x="32" y="444" class="label">阶段内的迭代</text>
+  <g class="iteration">
+    <text x="278" y="444">初始迭代</text>
+    <text x="378" y="444">E1</text>
+    <text x="460" y="444">E2</text>
+    <text x="542" y="444">C1</text>
+    <text x="624" y="444">C2</text>
+    <text x="706" y="444">…</text>
+    <text x="773" y="444">T1</text>
+    <text x="826" y="444">T2</text>
+  </g>
+
+  <rect x="24" y="474" width="13" height="13" rx="2" fill="#79b2dd"/>
+  <text x="44" y="486" class="label">6 个过程工作流</text>
+  <rect x="203" y="474" width="13" height="13" rx="2" fill="#7bbca5"/>
+  <text x="224" y="486" class="label">3 个支持工作流</text>
+  <text x="414" y="486" class="label">波形越高，表示该工作流在当时的投入越集中</text>
+</svg>
