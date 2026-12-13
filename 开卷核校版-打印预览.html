@@ -1,0 +1,1826 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>软件方法与过程 · 开卷速查</title><style>@page{size:A4;margin:14mm 13mm 15mm;@bottom-center{content:"软件方法与过程    /    " counter(page) "    ·    " counter(pages);font:9pt sans-serif}}
+body{max-width:184mm;margin:auto;font:10pt/1.47 "Noto Sans CJK SC","Microsoft YaHei",sans-serif;color:#141e26} h1,h2,h3,h4{break-after:avoid;margin:.55em 0 .35em;line-height:1.3}h1{font-size:17pt}h2{font-size:14pt;border-bottom:1.5pt solid #213e4f}h3{font-size:12pt;border-left:3pt solid #245570;padding-left:6pt}a{color:#153c53;text-decoration:none}table{width:100%;border-collapse:collapse;font-size:9.3pt;line-height:1.4}td,th{padding:3pt 4pt;border:.65pt solid #8899a2;text-align:left;overflow-wrap:anywhere}th{background:#e1e9ed}td:first-child{font-weight:600}tr,img,li,blockquote{break-inside:avoid}thead{display:table-header-group}p,ul,ol{margin:5pt 0}ul,ol{padding-left:1.5em}img{display:block;max-height:205mm;max-width:100%;margin:auto}blockquote{margin:5pt;border-left:2pt solid #888;padding-left:5pt}table:first-of-type{font-size:9pt}table:first-of-type td:nth-child(1){width:20%}table:first-of-type td:nth-child(2){width:45%}table:first-of-type td:nth-child(3){width:17%}p:has(img){break-inside:avoid}*{print-color-adjust:exact}
+p:has(>a:only-child[id]){margin:0;line-height:0}
+p:has(>a:is(#q21,#q21-activity,#q21-class,#q22,#answers)){break-before:page}
+img[src$="use-case.png"]{max-height:163mm}
+img[src$="activity.png"]{width:170mm;max-width:98%}
+img[src$="class.png"]{max-height:222mm}
+</style><body><h1 id="软件方法与过程开卷复习资料">《软件方法与过程》开卷复习资料</h1>
+<p><strong>查题先看下表，查原图翻课件。</strong> § 指本册小节，p. 指 495 页课件的 PDF 页码。练习题号沿用学习通「期末练习题」。</p>
+<p><strong>本册起始页（打印后手填）</strong>　绪论 ___　RUP ___　敏捷 ___　MP ___　DevOps ___　AI ___<br />
+UML ___　第 21 题三图 ___　第 22 题论述 ___　1–20 题答案 ___　<a href="#slide-lookup">课件图表速查</a> ___</p>
+<p><a id="lookup"></a></p>
+<h2 id="考场速查">考场速查</h2>
+<table>
+<thead>
+<tr class="header">
+<th>题干关键词</th>
+<th>一眼看答案</th>
+<th>资料小节</th>
+<th>课件</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>软件产业第三阶段、软件危机</td>
+<td>软件工程阶段形成工程化的原则、方法和标准</td>
+<td><a href="#industry">§1.1 产业演进</a></td>
+<td>p.5</td>
+</tr>
+<tr class="even">
+<td>瀑布、原型、增量、螺旋、喷泉</td>
+<td>稳定需求选瀑布，需求难确定用原型。增量分批交付，螺旋重风险，喷泉适合面向对象开发</td>
+<td><a href="#models">§1.3 生命周期模型</a></td>
+<td>p.11–19</td>
+</tr>
+<tr class="odd">
+<td>软件过程、过程模式、四要素</td>
+<td>软件过程覆盖需求至废弃。模式把生命周期、人员、方法、产品关联起来</td>
+<td><a href="#process">§1.2 定义</a></td>
+<td>p.7、10、21–23</td>
+</tr>
+<tr class="even">
+<td>RUP 特点、用例与构架</td>
+<td>用例驱动、以构架为中心、迭代和增量。用例与构架相互影响，必须并行开发</td>
+<td><a href="#rup-terms">§2.1 RUP 术语</a></td>
+<td>p.104、129</td>
+</tr>
+<tr class="odd">
+<td>RUP 每次迭代、横轴、纵轴、六加三</td>
+<td>横轴是时间，纵轴是工作流。6 个核心过程工作流 + 3 个支持工作流，每轮最多可能涉及 9 个</td>
+<td><a href="#rup-workflows">§2.2 工作流</a></td>
+<td>p.54、57、59–60</td>
+</tr>
+<tr class="even">
+<td>RUP 分析设计角色</td>
+<td>构架设计师、构架复审员、设计员、数据库设计员、设计复审员</td>
+<td><a href="#rup-workflows">§2.2 工作流表</a></td>
+<td>p.65</td>
+</tr>
+<tr class="odd">
+<td>RUP 四阶段、里程碑</td>
+<td>先启→生命周期目标，精化→生命周期构架，构建→最初操作性能，产品化→产品发布</td>
+<td><a href="#rup-phases">§2.3 阶段和里程碑</a></td>
+<td>p.80、82、85、87、89</td>
+</tr>
+<tr class="even">
+<td>RUP 工件五类、构架五视图</td>
+<td>工件按形式分模型、模型元素、文档、源代码、可执行文件。视图分用例、分析、设计、实施、实现</td>
+<td><a href="#rup-tailoring">§2.4 RUP 方法与工件</a></td>
+<td>p.103、124–125</td>
+</tr>
+<tr class="odd">
+<td>敏捷价值观、合同谈判、近细远粗</td>
+<td>客户合作优先于合同谈判。计划近期细、远期粗</td>
+<td><a href="#agile">§3.1 敏捷宣言</a></td>
+<td>p.149–165、167–184</td>
+</tr>
+<tr class="even">
+<td>XP、四项价值、站会、TDD</td>
+<td>沟通、简单、反馈、勇气。TDD 先写测试再实现</td>
+<td><a href="#xp">§3.2 XP</a></td>
+<td>p.186–194、214</td>
+</tr>
+<tr class="odd">
+<td>谁能取消 Sprint</td>
+<td><strong>Sprint 目标过时，只有产品负责人（PO）有权取消</strong></td>
+<td><a href="#scrum-roles">§3.3 Scrum 角色</a></td>
+<td>p.241</td>
+</tr>
+<tr class="even">
+<td>Sprint 时长、计划会、8／15／4／3</td>
+<td>Sprint 最长一个月。一个月的 Sprint 中，计划会最多 8 小时、评审最多 4 小时、回顾最多 3 小时。每日 Scrum 每个工作日 15 分钟</td>
+<td><a href="#scrum-events">§3.3 Scrum 事件</a></td>
+<td>p.241–246</td>
+</tr>
+<tr class="odd">
+<td>Scrum 工件、DoD</td>
+<td>产品待办→产品目标，Sprint 待办→Sprint 目标，增量→DoD。达到 DoD 才可发布或在评审展示</td>
+<td><a href="#scrum-artifacts">§3.3 Scrum 工件</a></td>
+<td>p.230–239、252–253</td>
+</tr>
+<tr class="even">
+<td>AP 与 RUP</td>
+<td>AP 是一维迭代，以可工作软件衡量进度。RUP 是二维迭代，以阶段里程碑作为首要进度标准</td>
+<td><a href="#ap-rup">§3.4 AP 与 RUP 对比</a></td>
+<td>p.176、258–260（进度），p.276、278（优先级）</td>
+</tr>
+<tr class="odd">
+<td>MP 五阶段、前景与范围</td>
+<td>构想→计划→开发→稳定→发布。前景是远景目标，范围是本次要完成的目标</td>
+<td><a href="#mp-life">§4.1 MP 生命周期</a></td>
+<td>p.285–286、289–290</td>
+</tr>
+<tr class="even">
+<td>MP 风险、先基线化后冻结</td>
+<td>按概率与影响评级并制定应对方案。前期建立基线并受控变更，稳定阶段起冻结</td>
+<td><a href="#mp-principles">§4.2 MP 原则</a></td>
+<td>p.294、300、343</td>
+</tr>
+<tr class="odd">
+<td>MP 最小团队、开发能否兼测试</td>
+<td><strong>产品经理兼测试和用户体验，程序经理兼发布管理，开发工程师专职开发</strong></td>
+<td><a href="#mp-small-team">§4.3 最小团队</a></td>
+<td>p.318–320</td>
+</tr>
+<tr class="even">
+<td>MP 每日生成、均衡矩阵、IE</td>
+<td>每日生成可执行版本并快测。IE 固定进度、选择功能与性能、调整资源</td>
+<td><a href="#mp-method">§4.4 MP 方法与案例</a></td>
+<td>p.295–296、348、357–358、365–366、384</td>
+</tr>
+<tr class="odd">
+<td>DevOps、七环节、CI/CD</td>
+<td>编码→构建→测试→打包→发布→配置→监视。自动化和反馈支持跨角色协作</td>
+<td><a href="#devops">§4.5 DevOps</a></td>
+<td>p.386、389–393</td>
+</tr>
+<tr class="even">
+<td>AI 能做什么、提示词、GWT、AI-01 至 AI-10</td>
+<td>AI 擅长模板和补全。人负责、验证和决策。提示词含背景、约束、格式、数量</td>
+<td><a href="#ai-limits">§5.2 AI 辅助</a></td>
+<td>p.407、409–419、432</td>
+</tr>
+<tr class="odd">
+<td>UML 关系箭头</td>
+<td>include 基用例→被包含用例。extend 扩展用例→基用例。泛化 子→父。聚合/组合 菱形在整体端</td>
+<td><a href="#uml-symbols">UML 符号</a></td>
+<td>p.456、466–467</td>
+</tr>
+<tr class="even">
+<td>第 21 题、课件网上书店</td>
+<td>第 21 题用资料内三张配图。课件书店的用例、活动、类图分别翻 p.459、463、471</td>
+<td><a href="#q21">案例分析 第 21 题</a> · <a href="#uml-bookstore">UML 案例表</a></td>
+<td>p.459、463、471（网上书店）</td>
+</tr>
+<tr class="odd">
+<td>求购流程、泳道、类图多重性</td>
+<td>买家／平台／卖家三泳道。官方类图中，物品—订单、订单—支付记录均为 1 对 1</td>
+<td><a href="#q21-activity">第 21 题活动图</a> · <a href="#q21-class">第 21 题类图</a></td>
+<td>p.460–467（符号）</td>
+</tr>
+<tr class="even">
+<td>论述、项目四要素、运河志</td>
+<td>先写所选过程模式，再逐项写生命周期、人员、方法、产品的事实和结果</td>
+<td><a href="#q22-definitions">§22.1 定义</a> · <a href="#q22-project">论述 §22.2</a></td>
+<td>p.7、21–22、258–279</td>
+</tr>
+<tr class="odd">
+<td>画图题怎么做、画图步骤、得分点</td>
+<td>圈名词动词 → 列清单 → 画骨架 → 补关系 → 自检。先保元素齐全，再保方向和多重性</td>
+<td><a href="#uml-howto">画图题怎么做</a></td>
+<td>p.455–471</td>
+</tr>
+<tr class="even">
+<td>顺序、协作、状态、构件、部署</td>
+<td>看消息先后、对象连接、状态迁移、部件依赖、运行节点</td>
+<td><a href="#uml-other">UML 顺序/协作/状态/构件/部署</a></td>
+<td>p.472–495</td>
+</tr>
+</tbody>
+</table>
+<h2 id="目录">目录</h2>
+<ul>
+<li><a href="#chapter1">第 1 章　软件过程与生命周期模型</a></li>
+<li><a href="#chapter2">第 2 章　Rational 统一过程 RUP</a></li>
+<li><a href="#chapter3">第 3 章　敏捷过程、XP 与 Scrum</a></li>
+<li><a href="#chapter4">第 4 章　微软过程 MP 与 DevOps</a></li>
+<li><a href="#chapter5">第 5 章　AI 辅助软件过程</a></li>
+<li><a href="#uml">补充　UML 建模</a></li>
+<li><a href="#q21">案例分析　校园二手交易平台</a></li>
+<li><a href="#q22">论述　过程模式与个人项目</a></li>
+<li><a href="#answers">单选、判断 · 官方答案</a></li>
+<li><a href="#slide-lookup">课件图表速查</a></li>
+<li><a href="#sources">课件覆盖索引</a></li>
+</ul>
+<p><a id="chapter1"></a></p>
+<h2 id="第-1-章-软件过程与生命周期模型课件-p232">第 1 章　软件过程与生命周期模型（课件 p.2–32）</h2>
+<p><a id="industry"></a></p>
+<h3 id="11-软件产业演进">1.1 软件产业演进</h3>
+<table>
+<thead>
+<tr class="header">
+<th>阶段</th>
+<th>时期（按课件）</th>
+<th>特征</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>第一，程序设计</td>
+<td>20 世纪 60 年代中期以前</td>
+<td>程序按具体应用编写，规模小，常由同一人编写和使用，通常只保留程序清单。</td>
+</tr>
+<tr class="even">
+<td>第二，程序系统</td>
+<td>60 年代中期至 70 年代</td>
+<td>出现专门的软件开发组织，仍沿用个体化的方法。规模和复杂度上升，进度、成本、质量和维护暴露出软件危机。</td>
+</tr>
+<tr class="odd">
+<td>第三，软件工程</td>
+<td>70 年代至 80 年代中期</td>
+<td>形成工程化设计原则、方法和标准，软件危机有所缓解。参考题 1。</td>
+</tr>
+<tr class="even">
+<td>第四</td>
+<td>80 年代中期以后</td>
+<td>课件 p.6 提出「软件过程阶段？软件工程新阶段？」，并列举人工智能、并行计算等新技术带来的挑战。</td>
+</tr>
+</tbody>
+</table>
+<p>课件 p.4 记载，<strong>1968 年北约在联邦德国召开的会议正式提出并使用「软件工程」一词</strong>，会议讨论的是软件危机。</p>
+<p><a id="process"></a></p>
+<h3 id="12-三个定义与四要素">1.2 三个定义与四要素</h3>
+<table>
+<thead>
+<tr class="header">
+<th>概念</th>
+<th>可用于答题的表述</th>
+<th>课件</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>软件过程</td>
+<td>从软件项目需求定义开始，直至软件经使用后废弃为止，跨越整个生存期的系统开发、运行和维护等全部活动及相关项的总和。参考题 11。</td>
+<td>p.7–9</td>
+</tr>
+<tr class="even">
+<td>软件生命周期模型</td>
+<td>对软件过程中全部活动的生命周期结构框架所作的形式化描述，也叫软件生存期模型。</td>
+<td>p.10</td>
+</tr>
+<tr class="odd">
+<td>软件过程模式</td>
+<td>从成功或失败的软件开发实践中总结而成，是软件过程中生命周期、人员、方法、产品四大类要素的有机关联整体。参考题 22。</td>
+<td>p.21–23</td>
+</tr>
+</tbody>
+</table>
+<p>四要素对应 <strong>生命周期＝何时做什么，人员＝谁，方法＝如何，产品＝为实现什么</strong>。产品在项目分析里可写到具体的中间或最终产出。课件 p.9 列出无过程开发的四个表现：<strong>需求理解不一致、代码风格混乱、测试依赖人工、进度失控</strong>。</p>
+<p><a id="typical-processes"></a></p>
+<h4 id="rupapmp-三种典型软件过程模式">RUP、AP、MP 三种典型软件过程模式</h4>
+<p>课件 p.23 还列有集成产品开发（IPD）和 DevOps。以下按四要素速查 RUP、AP、MP。</p>
+<p><strong>RUP（Rational Unified Process，Rational 统一过程）</strong></p>
+<ul>
+<li><strong>生命周期</strong>采用二维结构。横轴按时间排列先启、精化、构建、产品化四个阶段，每阶段可有一次或多次迭代，以阶段里程碑检查进展。纵轴是核心工作流，每轮按目标选择所需工作流，例如需求、分析设计、实现和测试。</li>
+<li><strong>人员</strong>按分析员、开发人员、测试员、经理和其他角色分工，各角色承担规定的活动和工件，例如系统分析员维护用例模型，构架设计师负责构架设计。</li>
+<li><strong>方法</strong>用例驱动、以构架为中心、迭代和增量。用例确定开发与验证目标，先处理关键用例和主要构架风险，再逐轮实现、集成和测试。</li>
+<li><strong>产品</strong>包括用例模型、设计模型、源代码、测试用例、可执行版本等工件。工作流把参与角色、活动和工件联系起来，上游工件可作为下游活动的输入。</li>
+</ul>
+<p>详见<a href="#chapter2">第 2 章</a>，课件 p.54–60、79–110、114–129。</p>
+<p><strong>AP（Agile Process，敏捷过程）</strong></p>
+<ul>
+<li><strong>生命周期</strong>采用一维迭代，每轮交付一个有价值的可工作版本。交付周期尽量短，团队保持可持续节奏，以可工作的软件作为首要进度尺度。</li>
+<li><strong>人员</strong>把客户视为团队的一员，持续与客户协作并获取反馈。团队成员平等协作、共同承担职责，重视面对面交流和自组织。</li>
+<li><strong>方法</strong>近期计划细、远期计划粗，根据反馈响应需求变化，采用简单设计、重构和定期回顾。XP 的结对编程、Scrum 的 Sprint 计划会议都是课件中的实践示例。</li>
+<li><strong>产品</strong>优先交付可工作的软件，保留必要文档。人员、生命周期安排和方法都服务于尽早、持续地交付有价值的软件。</li>
+</ul>
+<p>详见<a href="#chapter3">第 3 章</a>，课件 p.146–184、256–279。</p>
+<p><strong>MP（Microsoft Process，微软过程）</strong> 由微软解决方案框架 MSF 的过程模型和组织模型提炼而成。</p>
+<ul>
+<li><strong>生命周期</strong>每轮依次经过构想、计划、开发、稳定、发布五个阶段，各阶段设结束里程碑，每轮发布一个递进版本。</li>
+<li><strong>人员</strong>分产品管理、程序管理、开发、测试、用户体验、发布管理六种角色，采用对等环形项目结构。产品经理对外管理用户需求，程序经理负责系统设计和项目组内部协调。</li>
+<li><strong>方法</strong>先确定项目前景、当期范围和产品特性优先级。前期对主要配置项建立基线并受控变更，进入稳定阶段起原则上冻结。开发中每日生成并快速测试，用均衡矩阵权衡进度、资源、功能与性能。</li>
+<li><strong>产品</strong>包括前景／范围说明书、功能说明书、项目计划、源代码、中间可执行版本和最终发布版本。功能说明书可用于确认产品特性、制订计划和检查实际成果。</li>
+</ul>
+<p>详见<a href="#chapter4">第 4 章</a>，课件 p.282–307、309–316、342–360。</p>
+<p><a id="models"></a></p>
+<h3 id="13-生命周期模型与适用场景">1.3 生命周期模型与适用场景</h3>
+<table>
+<thead>
+<tr class="header">
+<th>模型</th>
+<th>做法和选择依据</th>
+<th>课件</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>瀑布</td>
+<td>阶段顺序依赖，推迟实现。每阶段完成规定的文档并在结束前评审，后续发现问题可沿反馈环回修。需求清晰稳定时较合适。参考题 2。</td>
+<td>p.11–12</td>
+</tr>
+<tr class="even">
+<td>快速原型</td>
+<td>快速做反映主要需求的原型，让用户试用以理解目标系统、澄清需求。适合需求难以确定。</td>
+<td>p.13</td>
+</tr>
+<tr class="odd">
+<td>增量</td>
+<td>把产品拆成一系列增量，逐个设计、编码、集成和测试。并行能压缩时间，各增量需要共同边界和可集成的接口。p.15–16 的对比图应留意重叠程度与集成风险。</td>
+<td>p.14–16</td>
+</tr>
+<tr class="even">
+<td>螺旋</td>
+<td>每圈确定目标、备选方案与约束，评估方案及风险，再开发验证下一级产品并规划下一圈。图上向外表示累计费用增大，沿圈表示进度。适合高风险、规模大或复杂的项目。</td>
+<td>p.17–18</td>
+</tr>
+<tr class="odd">
+<td>喷泉</td>
+<td>围绕统一的对象不断充实和扩充，分析信息能延续到后续活动，强调迭代和无缝性，适用于面向对象开发。</td>
+<td>p.19</td>
+</tr>
+</tbody>
+</table>
+<p><strong>局限（p.20）</strong>：生命周期模型主要安排活动结构。落地还要回答怎么组织人员、用什么方法及工具。例如瀑布项目仍可用面向对象方法，也可以使用 GitHub，所用工具和过程安排各有选择。</p>
+<h3 id="14-ai-时代为什么仍需要过程">1.4 AI 时代为什么仍需要过程</h3>
+<p>课件 p.24–32 反驳四种推断：AI 能自行澄清需求、可以跳过设计、会自动做合适架构、能独立承担全部测试。用「作业提交系统」案例练复盘：需求模糊时先澄清业务规则；模块集成前确定边界与接口；性能、隐私和运维等质量目标由团队明确；AI 生成内容由人评审、测试和验收。规划和验证会占用前期时间，也能减少后期集成与返工损失。参考题 3 对应第 5 章 <a href="#ai-limits">AI 能力边界</a>。</p>
+<p><a id="chapter2"></a></p>
+<h2 id="第-2-章-rational-统一过程rup课件-p33144">第 2 章　Rational 统一过程（RUP）（课件 p.33–144）</h2>
+<p><a id="rup-terms"></a></p>
+<h3 id="21-概述与三个核心术语">2.1 概述与三个核心术语</h3>
+<ul>
+<li><strong>RUP</strong> 是可配置的软件过程模式。它从生命周期、人员、方法、产品四方面组织实践。课件 p.34–36。</li>
+<li><strong>用例</strong>从最终用户视角描述为达到目标而需要的系统行为。参与者可为人或外部系统。用例模型把「系统有何功能」转成「参与者需要何种服务」，还可驱动设计、实现和测试。学生成绩管理系统示例 p.37–42。
+<ul>
+<li>以「查询成绩」为例，<strong>参与者</strong>是学生，<strong>目标</strong>是查看自己某学期的成绩，<strong>系统行为</strong>是接收所选学期，显示已发布的成绩，未发布时给出提示。「学生查询成绩」「教师录入成绩」等用例及其与参与者的关系构成用例模型。开发时可据此实现查询和权限校验，测试时验证能否正常查询、未发布时是否提示、能否阻止查看他人成绩。</li>
+</ul></li>
+<li><strong>构架</strong>是系统所处环境中最高层次的概念，关心重要构件怎样组织并通过接口交互。不同模型可有不同构架视图，如用例、实施、设计视图。课件 p.43–47。
+<ul>
+<li>以成绩查询为例，查询页面把所选学期发给成绩服务，成绩服务调用权限模块确认学生只能查看自己的成绩，再从成绩库读取数据并返回。构架描述的就是这些主要部分的职责和接口，例如查询接口接收学期，返回课程和分数。</li>
+<li><strong>用例视图</strong>看学生查成绩、教师录成绩等关键场景。<strong>设计视图</strong>看成绩服务、权限模块和数据访问模块如何协作。<strong>实施视图</strong>看这些设计怎样落实到前端、后端和数据访问的代码模块或软件包中。</li>
+</ul></li>
+<li><strong>迭代</strong>是一轮受控的开发活动。开发迭代至少经历需求、分析与设计、实施、测试，以稳定可执行的发行版收尾。<strong>增量</strong>是相邻发行版的差异。迭代可逐步增加功能，也可从模糊到清晰反复求精。课件 p.48–51。</li>
+<li>三项突出特点是<strong>用例驱动、以构架为中心、迭代和增量</strong>。用例设定目标，构架提供框架，迭代在框架内逐步实现目标。优先考虑关键用例及高风险能力，先搭平台等基础结构，再细化构架。用例和构架相互影响，实践中必须并行开发。参考题 13，课件 p.104、129。</li>
+</ul>
+<p><a id="rup-workflows"></a></p>
+<h3 id="22-二维生命周期与工作流">2.2 二维生命周期与工作流</h3>
+<p><strong>一个生命周期循环交付一个产品版本。</strong> 每个循环有四个阶段，每阶段含一次或多次迭代。<strong>一轮迭代最多涉及 6 个核心过程工作流和 3 个支持工作流</strong>，按当前阶段和上一轮结果剪裁。<strong>横轴是时间和动态结构</strong>，可定位循环、阶段、迭代和里程碑。<strong>纵轴是核心工作流</strong>，投入强度随阶段和目标而变。参考题 4、12，课件 p.54、57、59–60。</p>
+<p><img src="配图/rup-two-dimensional-lifecycle.svg" alt="RUP 二维生命周期示意图，横轴是阶段与迭代，纵轴是九个核心工作流" /></p>
+<p>图据课件 p.54 简化重绘，迭代次数和波形高度为示意。<strong>竖着看一轮迭代</strong>，例如 E1（精化的第一轮），需求、分析设计、实现等工作流可以同时开展。<strong>横着看一条工作流</strong>，例如需求，它在先启阶段投入较多，后续迭代还会继续细化。</p>
+<table>
+<thead>
+<tr class="header">
+<th>类别与工作流</th>
+<th>任务、典型角色和工件</th>
+<th>课件</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>过程 · 业务建模</td>
+<td>理解客户组织目标、业务流程和职责。业务流程分析员、业务设计员、业务模型复审员。业务用例模型与业务对象模型。</td>
+<td>p.61–62、115</td>
+</tr>
+<tr class="even">
+<td>过程 · 需求</td>
+<td>捕获需求并形成共识。主要角色为系统分析员、用户界面设计员、需求复审员。主要工件为用例模型、用户界面模型。完整工件集见 p.116。</td>
+<td>p.63–64、116</td>
+</tr>
+<tr class="odd">
+<td>过程 · 分析设计</td>
+<td>将需求转为适配实现环境的健壮设计。<strong>构架设计师、构架复审员、设计员、数据库设计员、设计复审员</strong>。设计模型、类、包、子系统、接口等。参考题 5。</td>
+<td>p.65–66、117</td>
+</tr>
+<tr class="even">
+<td>过程 · 实现</td>
+<td>构架设计员、实施员、集成员、代码复审员实现并测试构件，集成可执行系统。主要工件是实施模型，含实施子系统和构件。</td>
+<td>p.67–68、118</td>
+</tr>
+<tr class="odd">
+<td>过程 · 测试</td>
+<td>验证功能、性能、对象交互及集成；识别缺陷并在部署前解决。测试员、测试设计员；测试计划、用例与结果等。</td>
+<td>p.69–70、119</td>
+</tr>
+<tr class="even">
+<td>过程 · 部署</td>
+<td>部署经理、实施员、技术文档编写员、课程开发员负责打包安装交付。可自定义安装、市售或通过互联网使用，发布前做 Beta 测试。工件包括产品版本和培训文档。</td>
+<td>p.71–72、120</td>
+</tr>
+<tr class="odd">
+<td>支持 · 配置和变更管理</td>
+<td>配置经理、变更控制经理、集成员控制版本、配置项及变更。工件包括配置管理计划、存储库、工作区、变更请求。</td>
+<td>p.73–74、121</td>
+</tr>
+<tr class="even">
+<td>支持 · 项目管理</td>
+<td>项目经理、项目复审员平衡目标与约束并管理风险。工件包括商业理由、风险/迭代/质量保证计划及评估文档。</td>
+<td>p.75–76、122</td>
+</tr>
+<tr class="odd">
+<td>支持 · 环境</td>
+<td>过程工程师和工具专家提供开发环境。工件包括工作流程指南、工具、工具指南。</td>
+<td>p.77–78、123</td>
+</tr>
+</tbody>
+</table>
+<p><a id="rup-phases"></a></p>
+<h3 id="23-四阶段交付物和结束里程碑">2.3 四阶段、交付物和结束里程碑</h3>
+<table>
+<thead>
+<tr class="header">
+<th>阶段</th>
+<th>主要目标和评审关注点</th>
+<th>结束里程碑</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>先启 Inception</td>
+<td>定义业务用例和范围；形成对需求、优先级、成本进度及风险的共识，拟定风险缓解策略。</td>
+<td><strong>LCO（Lifecycle Objectives，生命周期目标）</strong>。确认要做什么、范围有多大，以及按估算是否值得继续做。</td>
+</tr>
+<tr class="even">
+<td>精化 Elaboration</td>
+<td>建立稳定构架、消除主要风险、细化项目计划；评估构架、用例理解、计划与实际投入。</td>
+<td><strong>LCA（Lifecycle Architecture，生命周期构架）</strong>。确认核心构架已经稳定、主要风险已得到处理，可以进入全面构建。</td>
+</tr>
+<tr class="odd">
+<td>构建 Construction</td>
+<td>开发并集成功能和构件，开展全面测试；确认发行版足够稳定、涉众和部署就绪、投入可以接受。</td>
+<td><strong>IOC（Initial Operational Capability，课件译为「最初操作性能」）</strong>。确认版本足够稳定，具备部署到用户群体的条件。参考题 6。</td>
+</tr>
+<tr class="even">
+<td>产品化 Transition</td>
+<td>将产品交付给用户，关注使用反馈、用户满意与资源耗费。</td>
+<td><strong>产品发布（Product Release）</strong>。确认产品已交付，并检查用户是否满意。</td>
+</tr>
+</tbody>
+</table>
+<p><strong>精化评审（p.84）</strong>：确认前景和需求稳定，用可执行原型证明主要风险已妥善解决。构建迭代计划要详细可行、有可靠估算，涉众认可当前构架和计划能实现目标，实际耗费可接受。</p>
+<p>以学生成绩管理系统的精化阶段为例。这个阶段要验证核心构架能否支撑业务，并尽早解决主要风险。课件 p.59、79–90。</p>
+<ol type="1">
+<li><strong>项目计划定每轮的目标。</strong> 例如把精化阶段安排成两轮，每轮一周。第一轮做出可运行的成绩查询原型，第二轮验证不同角色的数据访问权限。</li>
+<li><strong>详细迭代计划定每轮要做哪些工作。</strong> 第一轮先澄清学生能查哪些成绩（需求），再定义页面与成绩服务的接口（分析设计），接着实现查询（实现），最后验证正常查询和未发布提示（测试）。这些工作可以安排在同一轮内。</li>
+<li><strong>根据实际结果调整下一轮。</strong> 如果第一轮发现学生和教师的权限规则还没说清，第二轮就增加需求澄清和权限测试，把成绩导出留到后面。这就是「剪裁」工作流：根据当前阶段的目标和上一轮的结果，调整本轮做哪些活动、做到什么程度。</li>
+<li><strong>先用一个小增量验证高风险问题。</strong> 先在成绩查询这条链路上验证权限方案，再扩展到录入、发布等功能。如果方案有问题，早期主要修改查询原型涉及的模块，减少后续功能接入后的返工。</li>
+</ol>
+<p><a id="rup-tailoring"></a></p>
+<h3 id="24-人员方法工件实施">2.4 人员、方法、工件、实施</h3>
+<ul>
+<li><strong>五类角色</strong>：分析员、开发人员、测试员、经理、其他角色。角色规定行为和职责，可由几人协作；一个人也可以承担多种角色。系统分析员界定系统并保证用例模型一致完整。课件 p.92–97。</li>
+<li><strong>用例的两项作用（p.100–102）</strong>：一是发现需求并用用户和开发人员都易懂的方式表达。二是贯穿开发，用例模型驱动设计、实现、测试，也为部署阶段的用户手册提供依据。</li>
+<li><strong>构架的五个模型视图（p.103）</strong>：用例、分析、设计、实施、实现。每个视图取对应模型中对构架重要的部分。测试模型用于验证构架基线。可视化建模用 UML，课件工具例有 RequisitePro 和 Rose（p.109–112）。</li>
+<li><strong>工件</strong>是开发过程中产生的中间或最终产品。课件 p.114–125。
+<ul>
+<li><strong>按工作流分</strong>，看工件归哪类工作。RUP 有六个过程工作流和三个支持工作流，例如用例模型属于需求工作流的工件。</li>
+<li><strong>按流向分</strong>，看工件在活动中起什么作用。用例模型是需求分析的<strong>输出</strong>，也是后续设计和测试的<strong>输入</strong>。编写用例时参考的模板是<strong>辅助项</strong>。「上游输出作为下游输入」就是前一项工作的成果成为后一项工作的依据。</li>
+<li><strong>按存在形式分五类（p.124）</strong>：模型（用例模型）、模型元素（类或子系统）、文档（商业理由或构建文档）、源代码（Java 源程序）、可执行文件（如 .exe）。课件强调模型的价值，工件服务用户及其他相关人员。</li>
+</ul></li>
+<li><strong>四要素的连接</strong>。课件 p.127–128 讨论的是<strong>生命周期、人员、方法、产品</strong>如何配合。下面用「学生查询成绩」说明。
+<ul>
+<li><strong>生命周期（何时做什么）</strong>：在精化阶段第一轮迭代安排梳理成绩查询规则、编写用例。</li>
+<li><strong>人员（谁来做）</strong>：系统分析员负责梳理规则、编写用例，并维护用例模型。</li>
+<li><strong>方法（怎么做）</strong>：访谈学生和教务人员，依据访谈记录写清正常查询和成绩未发布等场景。</li>
+<li><strong>产品（为实现什么、形成什么成果）</strong>：形成「学生查询成绩」用例并纳入用例模型，为后续设计权限校验和编写测试用例提供依据。</li>
+<li><strong>四者怎么连起来</strong>。迭代计划安排这项工作，需求工作流把系统分析员、编写用例的活动和用到或产出的工件组织在一起。用例模型也可指定系统分析员为负责人，规则有遗漏时由该角色更新。</li>
+</ul></li>
+<li><strong>优势与局限</strong>：迭代有利于降风险、适应变化，通用框架可剪裁。四阶段和九工作流是框架常量，迭代数量、时长、目标、工作流重点随规模、经验、资源和约束改变。课件列出的局限包括四要素和工件优先级未明确、人员质量及协作方式描述有限、产品质量要求未专门论述（p.125、135）。课件 p.129–136。</li>
+<li><strong>实施策略</strong>：确定实施范围 → 分析环境、剪裁并制订项目和迭代计划 → 执行 → 按迭代目标和里程碑评估改进。p.137 标「四个步骤」，p.139 另列第 5 项「吸收其他过程原则」。二手书平台示例展示如何安排阶段、迭代和分工，并裁剪应交工件。课件 p.137–144。</li>
+</ul>
+<p><a id="chapter3"></a></p>
+<h2 id="第-3-章-敏捷过程xp-与-scrum课件-p145279">第 3 章　敏捷过程、XP 与 Scrum（课件 p.145–279）</h2>
+<p><a id="agile"></a></p>
+<h3 id="31-敏捷过程-ap-与敏捷宣言">3.1 敏捷过程 AP 与敏捷宣言</h3>
+<p>敏捷过程适用于需要频繁反馈、快速验证需求的团队。XP 与 Scrum 是本章重点。四条价值观强调优先顺序，右侧事项仍有价值。课件 p.146–166。</p>
+<table>
+<thead>
+<tr class="header">
+<th>价值观</th>
+<th>可用的答题解释</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>个体和交互胜过过程和工具</td>
+<td>先培养团队合作与直接反馈，再根据任务选过程和工具。</td>
+</tr>
+<tr class="even">
+<td>可以工作的软件胜过面面俱到的文档</td>
+<td>以软件运行成果衡量价值。保留能解释系统原理、结构或使用方式的关键文档，避免重复且难维护的文档。</td>
+</tr>
+<tr class="odd">
+<td>客户合作胜过合同谈判</td>
+<td>持续与客户澄清需求和验收，合同可约定协作方式。题目如声称需求能一次写全并主张合同优先，应判错。参考题 14。</td>
+</tr>
+<tr class="even">
+<td>响应变化胜过遵循计划</td>
+<td>计划应灵活可塑，近期任务详细安排，远期保留调整空间。参考题 7、19。</td>
+</tr>
+</tbody>
+</table>
+<p><strong>十二条原则（p.167–184）</strong>：</p>
+<table>
+<thead>
+<tr class="header">
+<th>序号</th>
+<th>要点</th>
+<th>序号</th>
+<th>要点</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>尽早、持续交付有价值的软件，让客户满意</td>
+<td>7</td>
+<td>可工作的软件是首要进度尺度</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>开发后期也欢迎需求变化，利用变化创造优势</td>
+<td>8</td>
+<td>各方维持长期可持续节奏</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>经常交付可用软件，间隔数周到数月，越短越好</td>
+<td>9</td>
+<td>持续关注技术卓越与优秀设计，必要时重构</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>商务人员和开发人员日常协作</td>
+<td>10</td>
+<td>简单化，尽量减少不必要的工作</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>围绕受激励的个体组队，提供支持并信任团队</td>
+<td>11</td>
+<td>好的构架、需求和设计来自自组织团队</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td>面对面交流是高效的信息传递方式</td>
+<td>12</td>
+<td>定期反省工作方法并调整行为</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Martin 文档第一定律（p.157）</strong>：「直到迫切需要并且意义重大时，才进行文档编制。」例如保留指导后续开发的设计文档和用户真正需要的手册。</p>
+<p>换题识别：以文档数量或写了多少代码衡量进度，容易忽略第 7 条。反复加班违反可持续性。过早为假想功能设计违反简单性。保留一份高价值设计说明、需要时编制手册，都符合敏捷价值观。</p>
+<p><a id="xp"></a></p>
+<h3 id="32-极限编程-xp">3.2 极限编程 XP</h3>
+<p>XP 由 Kent Beck 提出。按课件列的四项价值记 <strong>沟通、简单、反馈、勇气</strong>。它常适合规模小、工期紧、需求变化大且质量要求高的团队。课件 p.185–189、223–224。</p>
+<table>
+<thead>
+<tr class="header">
+<th>课件中的实践</th>
+<th>关键词与边界</th>
+<th>课件</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1 客户作为团队成员</td>
+<td>客户代表与团队紧密协作，明确需求、答疑、给出功能验收测试。</td>
+<td>p.190</td>
+</tr>
+<tr class="even">
+<td>2 站立会议</td>
+<td>围绕三问同步：昨天做了什么、今天做什么、有什么障碍。不超过 15 分钟，复杂问题会后解决。</td>
+<td>p.191–194</td>
+</tr>
+<tr class="odd">
+<td>3 结对编程</td>
+<td>两人同机协作，一人编码，一人关注正确性和可读性，可交换职责；也是非正式同行评审。</td>
+<td>p.195–196</td>
+</tr>
+<tr class="even">
+<td>4 开放工作空间</td>
+<td>方便开发、测试、客户沟通，将图表和看板公开。</td>
+<td>p.197</td>
+</tr>
+<tr class="odd">
+<td>5 用户素材/用户故事</td>
+<td>简短需求提示，同时是估算和排序工具；细节在对话与验收中明确。</td>
+<td>p.198–199</td>
+</tr>
+<tr class="even">
+<td>6 验收测试</td>
+<td>客户用可验证例子说明业务接受条件，实现前或同时编写。</td>
+<td>p.200–203</td>
+</tr>
+<tr class="odd">
+<td>7 简单设计</td>
+<td>设计满足当前迭代，随新需求演化。</td>
+<td>p.204</td>
+</tr>
+<tr class="even">
+<td>8 重构</td>
+<td>保持外在行为，改善内部结构；仍要把握架构和概要设计。</td>
+<td>p.205–206</td>
+</tr>
+<tr class="odd">
+<td>9 隐喻</td>
+<td>用全队共有的系统图景解释系统怎样工作、新功能怎样接入。</td>
+<td>p.207–208</td>
+</tr>
+<tr class="even">
+<td>10 短交付周期</td>
+<td>课件用每两周交付可工作软件举例，以展示和反馈推动下一轮。</td>
+<td>p.209–210</td>
+</tr>
+<tr class="odd">
+<td>11 持续集成</td>
+<td>频繁集成功能，自动构建和测试，失败及时修复。</td>
+<td>p.211–213</td>
+</tr>
+<tr class="even">
+<td>12 测试驱动开发</td>
+<td>测试先行，再写实现使测试通过，必要时在测试保护下重构。</td>
+<td>p.214</td>
+</tr>
+<tr class="odd">
+<td>13 计划游戏</td>
+<td>开发估算成本，客户结合价值与成本选下轮功能，按进展调整。</td>
+<td>p.215</td>
+</tr>
+<tr class="even">
+<td>14 集体所有权</td>
+<td>团队成员可改动各处代码，改后须通过相关测试。</td>
+<td>p.216</td>
+</tr>
+<tr class="odd">
+<td>15 可持续开发速度</td>
+<td>课件要求每周不超过 40 小时、加班不得连续超过两周。</td>
+<td>p.217</td>
+</tr>
+</tbody>
+</table>
+<p><strong>过程（p.218–222）</strong>：用户故事和隐喻 → 必要时用 Spike 验证架构疑问（有时间上限的探索任务） → 客户排优先级 → 制订交付和迭代计划 → 将任务拆成 1–2 天可完成的小项 → 站会、共享代码、单测和集成 → 验收并反馈。CRC 表示类、职责、协作者。</p>
+<p><strong>XP 选型（p.223）</strong>：团队超过 10 人、成员异地、编译或测试周期长、系统难测试、重构代价高、组织难以接受 XP 文化时，实施难度较大。</p>
+<p><strong>先基线化、后冻结属于 MP。</strong> 前期建立基线并受控变更，稳定阶段起冻结。参考题 8，课件 p.300、343。</p>
+<p><a id="scrum"></a></p>
+<h3 id="33-scrum-框架">3.3 Scrum 框架</h3>
+<p>Scrum 是面向复杂产品开发和维护的轻量框架。经验主义三支柱为 <strong>透明（让相关人看到结果，有共同理解）、检视（定期看实际结果）、适应（根据偏差调整）</strong>。五项价值为 <strong>承诺、专注、开放、尊重、勇气</strong>。团队跨职能、自管理，通常 10 人或更少，一次专注一个产品目标。课件 p.225–229、248。</p>
+<p><a id="scrum-roles"></a> <strong>Sprint 目标过时，只有产品负责人（PO）有权取消。</strong> 课件 p.241。</p>
+<table>
+<thead>
+<tr class="header">
+<th>职责</th>
+<th>主责</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Product Owner（PO，产品负责人）</td>
+<td>由一人担任，最大化产品价值，负责产品目标、写清待办项、排序及透明度。具体工作可委托，最终责任由 PO 承担。</td>
+</tr>
+<tr class="even">
+<td>Scrum Master（SM）</td>
+<td>对团队效能负责，服务开发人员、PO 和组织，辅导团队、推动移除障碍、保障事件时间盒。任务安排由开发人员自主管理，产品待办排序由 PO 负责。</td>
+</tr>
+<tr class="odd">
+<td>Developers（开发人员）</td>
+<td>指为可用增量工作的人。制订 Sprint 计划、维护 Sprint 待办列表、按 DoD 保证质量、每天按目标调整并彼此负责。课件 p.251 将任务拆成一天以内可完成的小项。</td>
+</tr>
+</tbody>
+</table>
+<p><a id="scrum-artifacts"></a></p>
+<table>
+<thead>
+<tr class="header">
+<th>工件</th>
+<th>承诺</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Product Backlog（产品待办列表）</td>
+<td>产品目标</td>
+<td>动态、有序的工作列表，可按价值、风险和依赖排序。先实现或放弃当前产品目标，再开始下一个。</td>
+</tr>
+<tr class="even">
+<td>Sprint Backlog（Sprint 待办列表）</td>
+<td>Sprint 目标</td>
+<td>本轮为什么做、做什么、怎么做。Sprint 目标在计划会确定并纳入待办，由开发人员随进展更新计划。</td>
+</tr>
+<tr class="odd">
+<td>Increment（增量）</td>
+<td>完成的定义 DoD</td>
+<td>与以前增量相容、达到质量要求的可用成果。同一 Sprint 可有多个增量，交付可以早于评审。</td>
+</tr>
+</tbody>
+</table>
+<p><strong>DoD（p.239）</strong>：条目达到 DoD 才可发布或在 Sprint 评审展示。若组织已有 DoD 标准，团队以它为最低要求。同一产品的多个 Scrum 团队共同定义并遵守同一 DoD。</p>
+<p><strong>故事点</strong>比较待办项的相对大小，综合工作量、复杂性、风险、不确定性和依赖。<strong>验收标准</strong>对应特定故事的业务要求，<strong>DoD</strong>对应产品增量一致的质量门槛。课件 p.230–239、248–253。</p>
+<p><a id="scrum-events"></a> <strong>Scrum 共五个事件。Sprint 本身是一个事件，最长一个月，包含下表四个会议和开发工作。</strong> 一个 Sprint 结束后，下一个马上开始。迭代期间要保护 Sprint 目标、维持质量，必要时与 PO 澄清范围。课件 p.241。</p>
+<table>
+<thead>
+<tr class="header">
+<th>会议</th>
+<th>做什么</th>
+<th>单次会议的时限</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Sprint Planning（计划会）</td>
+<td>讨论本轮为什么做、选做哪些待办、怎么完成。参考题 15。</td>
+<td>若 Sprint 为一个月，<strong>计划会最多 8 小时</strong>。</td>
+</tr>
+<tr class="even">
+<td>Daily Scrum（每日 Scrum）</td>
+<td>开发人员每个工作日检查离 Sprint 目标还有多远，并调整接下来的计划。</td>
+<td><strong>每个工作日一次，每次 15 分钟</strong>。</td>
+</tr>
+<tr class="odd">
+<td>Sprint Review（评审会）</td>
+<td>与利益相关者检视增量、了解变化并讨论下一步，可调整产品待办列表。</td>
+<td>若 Sprint 为一个月，<strong>评审会最多 4 小时</strong>。</td>
+</tr>
+<tr class="even">
+<td>Sprint Retrospective（回顾会）</td>
+<td>评审后，检查团队协作、流程、工具和质量做法，制订改进计划。</td>
+<td>若 Sprint 为一个月，<strong>回顾会最多 3 小时</strong>。</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Refinement（产品待办列表精化）是持续活动</strong>，按需澄清、拆分、增删条目并估算。评审看产品成果和下一步，回顾看团队怎样改进。<strong>白板</strong>跟踪待做、进行和完成。<strong>燃尽图</strong>横轴为时间，纵轴为剩余工作量，理想趋势降至零。课件 p.240–247、254–255。</p>
+<p><a id="ap-rup"></a></p>
+<h3 id="34-ap-和-rup-按四要素对比">3.4 AP 和 RUP 按四要素对比</h3>
+<table>
+<thead>
+<tr class="header">
+<th>要素</th>
+<th>AP（敏捷）</th>
+<th>RUP（Rational 统一过程）</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>生命周期</td>
+<td>一维、短周期；每轮交付有价值的软件，用工作软件衡量进度。</td>
+<td>二维；生命周期循环含四阶段，阶段内再迭代，进度通过阶段里程碑和迭代目标衡量。</td>
+</tr>
+<tr class="even">
+<td>人员</td>
+<td>客户持续参与、平等协作、自组织，明确人与交互的优先地位。</td>
+<td>具体角色和职责划分清晰，人员协作方式及优先级描述有限。</td>
+</tr>
+<tr class="odd">
+<td>方法</td>
+<td>动态满足需求、简单设计、反馈、反省改进。</td>
+<td>关键用例驱动，提前权衡适应性、可扩展性和复用需求。</td>
+</tr>
+<tr class="even">
+<td>产品</td>
+<td>可工作软件优先，保留必要文档。</td>
+<td>强调模型与各工作流工件。模型与可工作软件的优先级未明确。</td>
+</tr>
+</tbody>
+</table>
+<p>按课件 p.278，AP 的生命周期、人员、方法都服务于交付可工作的软件，个体在这三项中优先。RUP 对四要素未给统一优先级。初期重点是快速交付且扩展要求低，可用 AP 简单设计，后续以重构演进。已有明确扩展、复用等要求时，按 RUP 提前权衡构架（p.267–268）。课件以时间和资源有限的小型商业项目作为 AP 的典型场景。Jira、飞书和 PingCode 是课件中的协作工具示例。课件 p.256–279。</p>
+<p><a id="chapter4"></a></p>
+<h2 id="第-4-章-微软过程-mp-与-devops课件-p280400">第 4 章　微软过程 MP 与 DevOps（课件 p.280–400）</h2>
+<p><a id="mp-life"></a></p>
+<h3 id="41-微软过程的生命周期前景和范围">4.1 微软过程的生命周期、前景和范围</h3>
+<p>MP 从微软解决方案框架 MSF 的过程模型、组织模型提炼而成。各循环快速发布一个递进版本，每循环五个阶段，各有里程碑，阶段之间留缓冲。五阶段见课件 p.285，里程碑和典型交付项见 p.289–290。</p>
+<table>
+<thead>
+<tr class="header">
+<th>MP 五阶段</th>
+<th>里程碑与典型交付项</th>
+<th>与 RUP 大致对照</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>构想 Envisioning</td>
+<td><strong>前景/范围得到认可</strong>；前景/范围说明、风险评估、组织结构说明</td>
+<td>先启</td>
+</tr>
+<tr class="even">
+<td>计划 Planning</td>
+<td><strong>项目计划得到认可</strong>；功能说明书、风险管理计划、总体计划与进度表</td>
+<td>精化</td>
+</tr>
+<tr class="odd">
+<td>开发 Developing</td>
+<td><strong>项目范围内的所有特性开发完成</strong>；代码、可执行程序、安装脚本、冻结的功能说明、测试用例</td>
+<td>构建</td>
+</tr>
+<tr class="even">
+<td>稳定 Stabilizing</td>
+<td><strong>可发布版本准备就绪</strong>；黄金版本、版本注释、测试结果、项目文档、里程碑评审记录</td>
+<td>构建后段</td>
+</tr>
+<tr class="odd">
+<td>发布 Deploying</td>
+<td><strong>发布完成</strong>；运营与支持信息、知识库、最终文档和下一步工作计划</td>
+<td>产品化</td>
+</tr>
+</tbody>
+</table>
+<p><strong>「移交阶段」不在 MP 的五阶段名称里</strong>。参考题 9。<strong>项目前景 Vision</strong> 是对要解决什么问题的开放性描述，代表长远目标。<strong>项目范围 Scope</strong> 说明本次项目要实现的边界及交付内容。<strong>功能说明书</strong>表达产品特性、执行方式、组合关系与整体构架。先写单页说明书，概述功能、性能和优先级，再写详细说明书，说明技术实现。用它和客户确认产品、制定计划并检查产品是否走形。参考题 17，课件 p.285–288。</p>
+<p><a id="mp-principles"></a></p>
+<h3 id="42-mp-的十三条过程原则">4.2 MP 的十三条过程原则</h3>
+<table>
+<thead>
+<tr class="header">
+<th>条目</th>
+<th>可用于判断或案例题的要点</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1 计划兼顾不确定性</td>
+<td>制定项目计划和进度表时，为需求、技术、市场变化带来的意外变更和风险留出余地，例如设置缓冲区。见课件第 293 页。</td>
+</tr>
+<tr class="even">
+<td>2 有效风险管理</td>
+<td>使用成熟的风险管理模型，用概率／影响矩阵给风险评级。先判断风险有多可能发生，再判断发生后影响有多大，综合两项确定优先级，为高优先级风险制定应对方案。例如，若第三方接口可能延期并影响上线，可先用模拟接口开展开发和测试。RUP 强调每次迭代都要解决最突出的风险，课件指出两种做法可以互补。见课件第 294 页和参考题 18。</td>
+</tr>
+<tr class="odd">
+<td>3 经常生成过渡版并快速测试</td>
+<td>早建可编译框架，每日集成和构建，及时发现缺陷。</td>
+</tr>
+<tr class="even">
+<td>4 快速循环递进</td>
+<td>每次循环新增有效特性、提高质量。</td>
+</tr>
+<tr class="odd">
+<td>5 平衡特性与成本</td>
+<td>有限资源优先投入客户需要且价值高的特性。</td>
+</tr>
+<tr class="even">
+<td>6 建立确定的进度表</td>
+<td>进度表应保持稳定，确需调整时按变更管理程序处理。为保持灵活性，采用细致度逐渐降低的进度计划，即近期计划写得详细，越往后的计划越概括。见课件第 299 页和参考题 19。</td>
+</tr>
+<tr class="odd">
+<td>7 前景与概要指导，先基线化后冻结</td>
+<td>构想、计划、开发期为主要配置项建基线，按变更管理程序修改。稳定期起原则上冻结全部配置项，新变化通常排到后续版本。</td>
+</tr>
+<tr class="even">
+<td>8 小组并发与同步点</td>
+<td>大项目拆成小组并发工作，在同步点对齐和集成。</td>
+</tr>
+<tr class="odd">
+<td>9 大项目拆成可管理的产品单元</td>
+<td>按特性、模块等划分，加强可管理性与发布速度。</td>
+</tr>
+<tr class="even">
+<td>10 避免产品走形</td>
+<td>用功能说明书检查当前特性和状态；对照 RUP 的用例驱动。</td>
+</tr>
+<tr class="odd">
+<td>11 原型验证概念</td>
+<td>早期验证需求、技术可行性和范围。</td>
+</tr>
+<tr class="even">
+<td>12 零缺陷观念</td>
+<td>零缺陷是质量目标，允许存在受控且有记录的遗留缺陷。影响产品使用的缺陷要修复，其余暂不能修复的缺陷需记录并跟踪。</td>
+</tr>
+<tr class="odd">
+<td>13 非责难式里程碑评审</td>
+<td>围绕未完成的特性、延期原因和补救措施开展质量评审。IE Beta 2 延期后，团队确认特性比预估复杂，补充人员并删减次要特性（p.307）。</td>
+</tr>
+</tbody>
+</table>
+<p>课件 p.292–307、343–344、347。p.294 风险管理图的顺序是 <strong>识别 → 分析和分级 → 计划和调度 → 跟踪和报告 → 控制 → 学习</strong>。计划可兼顾确定性和灵活性：近期日程稳定，远期粗化并留缓冲。AP 在后期也欢迎变化，MP 在稳定阶段起原则上冻结。</p>
+<p><a id="mp-team"></a></p>
+<h3 id="43-六种角色对等环形与最小团队">4.3 六种角色、对等环形与最小团队</h3>
+<table>
+<thead>
+<tr class="header">
+<th>角色</th>
+<th>主要关注</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>产品管理</td>
+<td>对外管理用户需求和预期，代表客户，维护业务用例和项目前景。</td>
+</tr>
+<tr class="even">
+<td>程序管理</td>
+<td>对内管理范围、特性说明和进度，协调团队并组织取舍，在资源和期限约束下推动按期发布。</td>
+</tr>
+<tr class="odd">
+<td>开发</td>
+<td>负责特性的物理设计和实现，使产品达到可发布状态。</td>
+</tr>
+<tr class="even">
+<td>测试</td>
+<td>评估质量、发现和报告缺陷。</td>
+</tr>
+<tr class="odd">
+<td>用户体验</td>
+<td>关注可用性、用户学习和使用支持。</td>
+</tr>
+<tr class="even">
+<td>发布管理</td>
+<td>发布准备、部署与运维支持。</td>
+</tr>
+</tbody>
+</table>
+<p>项目组各角色<strong>地位对等、职能有别、彼此制约</strong>。组织矩阵<strong>横轴按专业技能划角色，纵轴为跨角色项目组</strong>。行政管理采用专家式垂直管理，「三架马车」是<strong>程序管理、开发、测试</strong>（p.309–310、323–324）。</p>
+<p><strong>组队七条（p.330–336）</strong>：小型多元、客户主动参与、共享前景、全员参与设计、共同管理与决策、同地点办公、大组拆分为小组并设同步点。各角色负责人对职责内的事项有最终决定权。p.327 的小组人数不多于 10 人，p.328–329 查物质和精神激励。</p>
+<p><a id="mp-small-team"></a> <strong>MP 最小团队 3 人（p.320）。</strong> 产品经理兼测试和用户体验，程序经理兼发布管理，开发工程师专职开发。开发角色不能兼任其他角色。产品管理和程序管理不能合并。角色合并表中 P＝可合并，U＝不建议合并，N＝不能合并。参考题 20，课件 p.318–320。</p>
+<p><strong>跨模式比较</strong>　p.321 将产品经理、程序经理、开发分别与 PO、Scrum Master、开发团队作类比。答 Scrum 职责以 p.249–251 为准，SM 负责促进团队效能，开发人员自主管理任务。</p>
+<p><a id="mp-method"></a></p>
+<h3 id="44-方法产品均衡矩阵及-ie-案例">4.4 方法、产品、均衡矩阵及 IE 案例</h3>
+<ul>
+<li><strong>构想与计划</strong>：确定前景与范围、对关键配置项基线化，以产品特性及其优先级指导项目；功能规格是可跟踪、可受控变更的文档。课件 p.342–345、375–378。</li>
+<li><strong>开发与测试</strong>：代码优化与高信度计算；源代码入库、每日 Check-in 和自动编译生成。手工与自动化测试互补，内部由开发人员按程序逻辑做白盒、独立测试组按需求规格做黑盒。无法设独立测试组时可由同级互测。外部由专业机构或现场用户参与。课件 p.346–352。</li>
+<li><strong>产品</strong>：前景/范围说明、功能说明书、计划与总结等文档，以及中间可执行版本和最终软件。课件 p.353–355。</li>
+<li><strong>均衡三角形</strong>：进度、资源（含人员及方法工具）、产品功能与性能相互制约。矩阵中「能接受」是固定条件或最低要求，「最佳」优先优化，「可调整」用于折中。IE 示例是固定进度、选择功能性能、调整资源。课件 p.356–360、384。</li>
+<li><strong>IE 案例</strong>：按界面、浏览器引擎等特性组织团队及子组；开发配套测试，前期识别新用户的关键需求；从单页规格到详细规格并受控更新；IE5.0 在构想阶段确定前景与范围，计划阶段形成单页和详细功能说明书，开发阶段发布候选版，稳定阶段发布内部 Beta 1 和公开 Beta 2，发布阶段推出正式版 RTM（p.365–366）；管理统一的源码、文档和 Bug 库。缺陷闭环是<strong>测试建单 → 程序经理分配 → 开发修复 → 测试用每日构建复验并关单</strong>（p.381）。发布后使用多种渠道和分层支持。课件 p.361–384。</li>
+</ul>
+<p><a id="devops"></a></p>
+<h3 id="45-devops-定义实践和案例">4.5 DevOps 定义、实践和案例</h3>
+<p><strong>DevOps</strong>（Development + Operations，开发 + 运维）强调开发、运维和质量保障跨角色协作，通过自动化和反馈更快、更频繁、更稳定地交付。传统割裂模式常有手工交接与反馈滞后；统一目标、可重复的工具链和运行监测能缩短交付与恢复周期。参考题 10，课件 p.385–392。</p>
+<table>
+<thead>
+<tr class="header">
+<th>关键词</th>
+<th>区别</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>持续集成 CI</td>
+<td>频繁合并，以自动构建和测试及早发现集成问题。</td>
+</tr>
+<tr class="even">
+<td>持续交付 Continuous Delivery</td>
+<td>合格版本持续保持可发布状态，生产发布可保留人工决策。</td>
+</tr>
+<tr class="odd">
+<td>持续部署 Continuous Deployment</td>
+<td>通过验证的版本自动部署到生产。</td>
+</tr>
+<tr class="even">
+<td>反馈与持续改进</td>
+<td>监控、日志、告警和事故分析反馈到开发与运维；评价可看交付周期、交付频率、故障及恢复。</td>
+</tr>
+</tbody>
+</table>
+<p><strong>课件工具链七环节（p.390）</strong>：编码 → 构建 → 测试 → 打包 → 发布 → 配置 → 监视。打包涉及制品仓库、部署前暂存，配置涉及基础设施配置、部署和基础设施即代码。课件用 GitHub、Gitee、云效与 Azure DevOps 说明平台整合，并用企业改造案例说明自动化减少重复手工操作、观测帮助发现问题。举例时按「原流程瓶颈 → 自动化和协作改动 → 交付与质量结果」组织。课件 p.393–400。</p>
+<p><a id="chapter5"></a></p>
+<h2 id="第-5-章-ai-辅助软件过程课件-p401439">第 5 章　AI 辅助软件过程（课件 p.401–439）</h2>
+<h3 id="51-概念演变与三条原则">5.1 概念、演变与三条原则</h3>
+<p>课件用「瀑布 → RUP/迭代 → 敏捷 → DevOps → AI 辅助」串起过程演变，并把 AI 工具能力从代码补全、对话生成扩展到项目级协助。<strong>AI 辅助软件过程</strong>是在全生命周期利用 AI 辅助或部分自动化重复性、模式化工作，让人处理创造、判断与沟通。三条原则是 <strong>AI 辅助、人负责；AI 生成、人验证；AI 提效、人决策</strong>。课件 p.402–407。</p>
+<p><a id="ai-limits"></a></p>
+<h3 id="52-十种用法与人工校验">5.2 十种用法与人工校验</h3>
+<table>
+<thead>
+<tr class="header">
+<th>场景</th>
+<th>AI 可做</th>
+<th>人要验证或决定</th>
+<th>课件</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>AI-01 产品目标</td>
+<td>归纳痛点和目标候选</td>
+<td>审核痛点证据、目标的用户价值和可衡量性</td>
+<td>p.410、423</td>
+</tr>
+<tr class="even">
+<td>AI-02 故事与验收</td>
+<td>拟故事和 Given–When–Then 验收标准</td>
+<td>确认业务事实，补权限、异常和边界</td>
+<td>p.411、423</td>
+</tr>
+<tr class="odd">
+<td>AI-03 待办排序</td>
+<td>列价值、风险、依赖，给排序方案</td>
+<td>PO 结合团队和用户实际决定优先级</td>
+<td>p.412、424</td>
+</tr>
+<tr class="even">
+<td>AI-04 Sprint 规划</td>
+<td>提出 Sprint 目标、任务细分和估算参考</td>
+<td>确认单一 Sprint 目标，开发人员按容量和依赖调整粒度</td>
+<td>p.413、424</td>
+</tr>
+<tr class="odd">
+<td>AI-05 架构和数据设计</td>
+<td>提供 ER 图、技术栈、API 和架构草案</td>
+<td>核对核心功能、团队能力、技术约束与过度设计</td>
+<td>p.414、425</td>
+</tr>
+<tr class="even">
+<td>AI-06 编码</td>
+<td>补全、生成模板或函数、搭建项目骨架、提出重构</td>
+<td>理解每段代码，检查库和接口、跑测试、做评审</td>
+<td>p.415–416、420–421</td>
+</tr>
+<tr class="odd">
+<td>AI-07 测试用例</td>
+<td>列正常、边界、异常三类场景</td>
+<td>补齐用例，执行测试并记录结果</td>
+<td>p.417、425</td>
+</tr>
+<tr class="even">
+<td>AI-08 缺陷日志</td>
+<td>提炼现象、给出可能原因与验证路线</td>
+<td>结合日志、数据、代码和复测确认根因</td>
+<td>p.418、425</td>
+</tr>
+<tr class="odd">
+<td>AI-09 评审反馈</td>
+<td>聚类、去重、提取高频主题</td>
+<td>核对原始反馈，识别出现少但影响大的问题</td>
+<td>p.404、419、426</td>
+</tr>
+<tr class="even">
+<td>AI-10 文档</td>
+<td>起草纪要、实验报告或总结</td>
+<td>核实事实、行动项、负责人及个人反思</td>
+<td>p.419、426</td>
+</tr>
+</tbody>
+</table>
+<p><strong>用户故事与验收（p.411）</strong>：作为〈角色〉，我想要〈活动〉，以便〈价值〉。验收写 <strong>Given</strong> 前置条件、<strong>When</strong> 执行操作、<strong>Then</strong> 可观察的结果。例：已登录的学生输入课程代码，系统显示课程名和指定教材的价格、库存。</p>
+<p><strong>提示词四要素（p.409）</strong>：背景、约束、格式、数量。可以给样例，分步生成，再追问反例或边界。<br />
+<strong>四类编码工具（p.415–416）</strong>：实时自动补全、对话式生成、项目级生成、重构与优化。前两者可分别用于重复 CRUD/参数补全和自然语言生成函数。项目级生成适合做原型或骨架，重构要验证行为和回归。<br />
+<strong>参考题 3</strong>：生成重复模板代码、补全代码最匹配 AI 的优势。澄清真实业务需求、产品价值排序和关键架构选型由人负责。课件 p.407、432。</p>
+<h3 id="53-sprint-实验日志与反思">5.3 Sprint 实验、日志与反思</h3>
+<ul>
+<li><strong>实验周次（p.422–426）</strong>：第 1 周 Sprint 0，AI-01/02 选题、目标和故事。第 2 周用 AI-03/04 精化待办并计划 Sprint 1。第 3–4 周用 AI-05–08 执行，第 5 周用 AI-09/10 评审反馈、回顾并整理记录。实验中的评审和回顾各 <strong>10–15 分钟</strong>。第 6–9 周做 Sprint 2，第 10 周答辩。</li>
+<li><strong>AI 使用日志</strong>应包含练习编号、场景、工具、原始提示词、输出摘要、人工修改、验证方式和责任人。课件 p.427。</li>
+<li>该实验的 AI 实践项占 20%，课件拆为日志完整性 10%、效果与质量 6%、使用反思 4%。课件 p.428。</li>
+<li>常见失误包括未理解就提交、未运行测试、把输出当事实、把真实经历外包给 AI、用了却未记录。答案例题可列出人工修改、验证和可观测收益，同时比较提示词、审查、返工与校验成本。课件 p.429–439。</li>
+<li>产品经理确认痛点、需求和价值。Scrum Master 可用 AI 整理会议和回顾记录、跟踪改进项。开发验证设计和实现，测试补全边界、异常并实际执行。<strong>AI 时代的四种核心能力</strong>：问题定义、判断、沟通协作、持续学习。课件 p.431–439。</li>
+</ul>
+<p><a id="uml"></a></p>
+<h2 id="补充-uml-建模课件-p440495">补充　UML 建模（课件 p.440–495）</h2>
+<p><strong>UML（Unified Modeling Language，统一建模语言）</strong> 用于可视化、规约、构造和文档化软件系统。与具体开发过程无关。课件 p.440–454。</p>
+<p><strong>一句话记图类型（p.446–447）</strong>：UML 图分两大类——<strong>结构图</strong>画"有什么"（类、构件、对象、组合结构、部署、包图），<strong>行为图</strong>画"怎么动"（用例、活动、状态机、交互图）。交互图又分顺序、通讯（=课件后文的「协作图」）、交互概览、定时图。</p>
+<p><strong>选图速查：题目问什么，就画什么</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>题目问的是</th>
+<th>用这个图</th>
+<th>图里画什么</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>谁用系统？系统能干啥？</td>
+<td>用例图</td>
+<td>人（参与者）、系统边框、功能（椭圆）</td>
+</tr>
+<tr class="even">
+<td>一件事从头到尾怎么走？</td>
+<td>活动图</td>
+<td>步骤、分支、并行、谁负责（泳道）</td>
+</tr>
+<tr class="odd">
+<td>系统里有哪些"东西"，彼此什么关系？</td>
+<td>类图</td>
+<td>类、属性、操作、连线、多重性</td>
+</tr>
+<tr class="even">
+<td>几个对象按先后顺序发什么消息？</td>
+<td>顺序图</td>
+<td>竖线（生命线）、横箭头（消息），<strong>强调时间</strong></td>
+</tr>
+<tr class="odd">
+<td>几个对象之间谁连着谁、发什么消息？</td>
+<td>协作图</td>
+<td>对象、连线、带编号的消息，<strong>强调连接</strong></td>
+</tr>
+<tr class="even">
+<td>一个对象有哪些状态，什么事件让它变？</td>
+<td>状态图</td>
+<td>状态、事件、条件、转移</td>
+</tr>
+<tr class="odd">
+<td>软件由哪些可换部件拼成？</td>
+<td>构件图</td>
+<td>构件、接口、依赖</td>
+</tr>
+<tr class="even">
+<td>软件装在哪些机器上？</td>
+<td>部署图</td>
+<td>节点（机器）、构件实例、通信线</td>
+</tr>
+</tbody>
+</table>
+<p><a id="uml-symbols"></a></p>
+<h3 id="用例活动类图符号">用例、活动、类图符号</h3>
+<p><strong>1. 用例图（p.455–459）</strong>：参与者画在框<strong>外</strong>，是与系统直接交互的<strong>角色</strong>（不是具体的人，一个人可对应多个参与者，也可以是外部系统），用例椭圆画在框<strong>内</strong>，用关联（实线）连起来。三种关系最爱考（p.456）：</p>
+<table>
+<thead>
+<tr class="header">
+<th>关系</th>
+<th>大白话</th>
+<th>判断口诀</th>
+<th>箭头</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>«include» 包含</td>
+<td>A 做的时候<strong>一定</strong>要做 B</td>
+<td>"必经之路"，无条件必须执行，<strong>不改变</strong>基用例的行为。如：确认收货 → 包含 → 支付</td>
+<td>虚线，<strong>基用例 → 被包含</strong>。即 <strong>A → B</strong>（A 是主用例，箭头指向 B），线上标 «include»</td>
+</tr>
+<tr class="even">
+<td>«extend» 扩展</td>
+<td>A 做的时候<strong>满足条件才</strong>加做 B，没有 B，A 也完整</td>
+<td>"可选附加"，满足条件才执行，<strong>会改变</strong>基用例的行为。如：生成订单 ← 扩展 ← 支付（p.459）</td>
+<td>虚线，<strong>扩展 → 基用例</strong>（方向与 include 相反）。即 <strong>B → A</strong>（B 是附加步骤，箭头指向主用例 A），线上标 «extend»</td>
+</tr>
+<tr class="odd">
+<td>泛化</td>
+<td>子"是一种"父</td>
+<td>如：学生是一种用户</td>
+<td>实线空心三角，<strong>子 → 父</strong></td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>易混：include 箭头指向<strong>被包含的</strong>；extend 箭头指向<strong>被扩展的主用例</strong>。看"必须还是可选"就能分。</p>
+</blockquote>
+<p><strong>2. 活动图（p.460, p.463）</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>符号</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>实心圆 / 带外环实心圆</td>
+<td>开始 / 结束</td>
+</tr>
+<tr class="even">
+<td>圆角矩形</td>
+<td>一个动作</td>
+</tr>
+<tr class="odd">
+<td>菱形</td>
+<td>判断节点通常一入多出，标互斥条件；合并节点多入一出，任一路到达即可继续</td>
+</tr>
+<tr class="even">
+<td>粗横条 / 粗竖条</td>
+<td>并行：分叉成多路同时做，再同步汇合</td>
+</tr>
+<tr class="odd">
+<td>泳道</td>
+<td>一列一个负责人，说明动作归谁</td>
+</tr>
+<tr class="even">
+<td>对象流</td>
+<td>动作之间传递的数据或对象</td>
+</tr>
+<tr class="odd">
+<td>发送／接收信号</td>
+<td>跨活动的事件触发</td>
+</tr>
+</tbody>
+</table>
+<p><strong>3. 类图（p.464–471）</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>要素</th>
+<th>写法</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>类框</td>
+<td>三格：类名 / 属性 / 操作。+ 公有、- 私有、# 保护。类名斜体 = 抽象类</td>
+</tr>
+<tr class="even">
+<td>抽象类、接口、模板类</td>
+<td>抽象类不能直接创建对象；接口只声明操作；模板类带类型参数（p.464–465）</td>
+</tr>
+<tr class="odd">
+<td>关联</td>
+<td>实线，可标角色、方向、多重性</td>
+</tr>
+<tr class="even">
+<td>多重性</td>
+<td>0..1 可有可无；1 恰好一个；0..* 任意多个；1..* 至少一个</td>
+</tr>
+<tr class="odd">
+<td>聚合</td>
+<td>空心菱形在<strong>整体</strong>端：特殊关联，整体与部分较松散，整体没了部分仍可存在、可用于别处（课件 p.466 例：类图—类）</td>
+</tr>
+<tr class="even">
+<td>组合</td>
+<td>实心菱形在<strong>整体</strong>端：部分随整体生灭（如：订单—支付记录）</td>
+</tr>
+<tr class="odd">
+<td>泛化（继承）</td>
+<td>实线空心三角 <strong>子 → 父</strong></td>
+</tr>
+<tr class="even">
+<td>实现</td>
+<td><strong>虚线</strong>空心三角 → 接口</td>
+</tr>
+<tr class="odd">
+<td>依赖</td>
+<td>虚线普通箭头 → 被依赖者：被依赖的类一变，依赖它的类受影响（p.467）</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>易混：<strong>实线</strong>空心三角 = 继承；<strong>虚线</strong>空心三角 = 实现接口。空心菱形 = 聚合（松），实心菱形 = 组合（紧）。</p>
+</blockquote>
+<p><strong>用例驱动怎么贯穿开发（p.453）</strong>：需求阶段的"参与者 + 用例" → 分析阶段的"边界类、控制类、实体类" → 设计阶段的"界面、控制、持久化构件"。<strong>类图转代码（p.468–470）</strong>：继承 = extends，持有或引用 = 成员变量，实现 = implements，使用 = 方法里用到。</p>
+<p><a id="uml-other"></a></p>
+<h3 id="顺序协作状态构件与部署">顺序、协作、状态、构件与部署</h3>
+<table>
+<thead>
+<tr class="header">
+<th>图</th>
+<th>怎么读</th>
+<th>要点</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>顺序图</strong>（p.472–475）</td>
+<td>每个对象一条竖线，<strong>从上往下就是时间先后</strong>，横箭头是消息，细长条是该对象正在执行</td>
+<td>消息名往往就是类里的操作名。符号对照 p.473（同步、异步、返回、销毁）</td>
+</tr>
+<tr class="even">
+<td><strong>协作图</strong>（p.476–481）</td>
+<td>对象之间画连线，消息旁编号 1、1.1、2…表示先后</td>
+<td>与顺序图<strong>内容等价可互转</strong>（p.478–480）：顺序图突出时间，协作图突出连接</td>
+</tr>
+<tr class="odd">
+<td><strong>状态图</strong>（p.482–486）</td>
+<td>圆角框是状态，箭头是转移，标「<strong>事件 [条件] / 动作</strong>」</td>
+<td>一个初始状态，可有多个终态。entry/ 进入时做，exit/ 离开时做。内部转换：做动作但<strong>不离开</strong>状态；外部转换：离开再进入。省略事件：内部活动做完自动转移（p.483）。例：订单收到"支付成功"→ 进入"已支付"</td>
+</tr>
+<tr class="even">
+<td><strong>构件图</strong>（p.487–490）</td>
+<td>矩形是构件（可替换的物理部分），接口是对外可用的服务。构件<strong>实现</strong>接口 = 对外提供服务；构件<strong>依赖</strong>接口 = 用别人的服务（箭头由构件指向接口）</td>
+<td>静态建模，通过依赖关系估计改一个构件会影响谁</td>
+</tr>
+<tr class="odd">
+<td><strong>部署图</strong>（p.491–495）</td>
+<td>长方体是节点（有存储和执行能力的运行时资源，如一台电脑），里面放构件实例；节点内用实现、依赖，<strong>节点之间用关联表示通信</strong>（p.492）</td>
+<td><strong>构件图管"软件怎么组织"，部署图管"装在哪、怎么通信"</strong></td>
+</tr>
+</tbody>
+</table>
+<p><a id="uml-bookstore"></a></p>
+<h3 id="按题目翻-uml-案例">按题目翻 UML 案例</h3>
+<table>
+<thead>
+<tr class="header">
+<th>题目</th>
+<th>用例</th>
+<th>活动</th>
+<th>类图</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>课件网上书店 My-eBookStore</td>
+<td>p.457–459，p.459 中「支付」扩展「生成订单」</td>
+<td>p.463，顾客与书店管理员泳道</td>
+<td>p.471，订单端 1、支付记录端 0..1，普通关联</td>
+</tr>
+<tr class="even">
+<td>学习通第 21 题校园二手交易平台</td>
+<td><a href="#q21-use-case">题 21 用例图</a>，「确认收货」包含「支付」</td>
+<td><a href="#q21-activity">题 21 活动图</a>，买家、平台、卖家泳道</td>
+<td><a href="#q21-class">题 21 类图</a>，订单和支付记录 1 对 1 组合</td>
+</tr>
+</tbody>
+</table>
+<p><a id="uml-howto"></a></p>
+<h3 id="画图题怎么做通用套路配第-21-题对照">画图题怎么做（通用套路，配第 21 题对照）</h3>
+<p><strong>总流程（5 步，每图通用）</strong></p>
+<ol type="1">
+<li><strong>圈名词、动词</strong>：读题干，名词候选＝参与者／类，动词短语候选＝用例／活动步骤。题干里每句话基本都对应图里的一个元素，别漏。</li>
+<li><strong>先列清单再画</strong>：先在草稿纸写「参与者 / 用例」「泳道 / 步骤 / 判断」「类 / 属性 / 关系」清单，再落笔。</li>
+<li><strong>先骨架后细节</strong>：先画主干（边框、泳道、主要类），再补关系、条件、多重性。</li>
+<li><strong>按题目指定范围画</strong>：题目问「求购流程」就只画求购，别把购买流程混进去。不要画超出题干的内容。</li>
+<li><strong>自检</strong>：对着符号表查方向、线型、起止，再回读一遍题干看有没有遗漏。</li>
+</ol>
+<p><strong>各图具体做法</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>图</th>
+<th>步骤</th>
+<th>必画 / 易丢分点</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>用例图</strong></td>
+<td>① 找参与者：题干里「谁」，含管理员、外部系统（如第三方支付）。② 找用例：每个参与者「能做什么」，用动宾短语命名（购买物品）。③ 画系统边框，参与者在外、用例在内，实线关联。④ 找关系：「必须经过」→ include；「满足条件才」→ extend；「是一种」→ 泛化</td>
+<td>① 边框别漏。② 参与者放框外。③ include 箭头指向被包含者，extend 箭头指向基用例（见 <a href="#uml-symbols">§符号表</a>）。④ 外部系统也要连线。⑤ 别把每个功能都硬拉 include/extend，题干没有就不画</td>
+</tr>
+<tr class="even">
+<td><strong>活动图</strong></td>
+<td>① 先定泳道（题干里有几个角色）。② 从实心圆起点开始，按题干时间顺序写动作（圆角矩形）。③ 遇到「是否 / 若 / 否则」画菱形，出口标 [条件]。④ 有「同时 / 并行」用粗条分叉汇合。⑤ 各分支交代去向，流程结束画带外环实心圆</td>
+<td>① 起点、终点齐全。② 判断菱形分流，合并菱形汇流；并行同步用粗条。③ 动作写在<strong>负责人</strong>的泳道内。④ 否分支按题意结束、重试或转到其他步骤。⑤ 动作用动词短语。⑥ 跨泳道的箭头表示交接</td>
+</tr>
+<tr class="odd">
+<td><strong>类图</strong></td>
+<td>① 名词 → 类，挑「有数据要保存」的（用户、订单、物品）。② 每类写 3–5 个关键属性（- 私有）和关键操作（+ 公有）。③ 找关系，按下面「类间关系怎么判断」逐条问。④ 在关联两端标多重性</td>
+<td>① 三格类框。② 继承箭头子→父。③ 菱形在<strong>整体</strong>端，实心＝组合。④ 多重性不能漏。⑤ 类名用名词、操作用动词。⑥ 共性可提取到父类，是否抽象按题意判断</td>
+</tr>
+<tr class="even">
+<td><strong>顺序图</strong></td>
+<td>① 列出参与对象，横向排开，各画生命线。② 自上而下按时间画消息箭头，标消息名。③ 有返回用虚线箭头</td>
+<td>对象在上方，按时间从上到下排列消息，必要时画返回。协作图靠消息编号表示先后</td>
+</tr>
+<tr class="odd">
+<td><strong>状态图</strong></td>
+<td>① 从初始状态出发。② 列出对象的所有状态（圆角框）。③ 找「事件 [条件] / 动作」写在转移箭头上。④ 画终态</td>
+<td>只有一个初始状态，转移标事件，别漏取消、失败等异常分支</td>
+</tr>
+</tbody>
+</table>
+<p><strong>类间关系怎么判断（两个类之间，按顺序问）</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>问自己</th>
+<th>答案</th>
+<th>用什么</th>
+<th>画法</th>
+<th>例子</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>① A「是一种」B 吗？</td>
+<td>是</td>
+<td><strong>泛化</strong>（继承）</td>
+<td>实线，空心三角在<strong>父类</strong>端（子 → 父）</td>
+<td>学生是一种用户</td>
+</tr>
+<tr class="even">
+<td>② A 是 B 的<strong>组成部分</strong>吗（整体—部分）？</td>
+<td>是 → ③，否 → ④</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>③ 整体没了，部分还有意义吗？</td>
+<td>没有，部分随整体消失，也不属于别的整体</td>
+<td><strong>组合</strong></td>
+<td>实线，<strong>实心</strong>菱形在整体端</td>
+<td>订单—支付记录</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>有，部分可独立存在、可用于别处</td>
+<td><strong>聚合</strong></td>
+<td>实线，<strong>空心</strong>菱形在整体端</td>
+<td>课件：类图—类（p.466）</td>
+</tr>
+<tr class="odd">
+<td>④ 有稳定的对象间联系吗？</td>
+<td>是</td>
+<td><strong>关联</strong></td>
+<td>普通实线，可标角色名、多重性</td>
+<td>学生—发布—二手物品</td>
+</tr>
+</tbody>
+</table>
+<p><strong>简记</strong>：是一种 → 泛化。是一部分且同生灭 → 组合。是一部分但能独立 → 聚合。稳定联系 → 关联。仅临时使用（如方法参数）→ 依赖，虚线箭头由使用者指向被使用者。</p>
+<p><strong>易混提示</strong></p>
+<ul>
+<li>拿不准是聚合还是关联时，<strong>画关联</strong>，不容易错。题目没明说整体—部分，不要硬画菱形。</li>
+<li>题干出现「包含、由……组成」且部分不能离开整体（订单与支付记录），优先考虑组合。</li>
+<li>聚合、组合的菱形在<strong>整体</strong>端。泛化的空心三角指父类，实现的空心三角指接口。</li>
+<li><strong>多重性读法</strong>：固定一端的一个对象，读另一端的数量。例如 p.471，一个订单对应 0 或 1 条支付记录，一条支付记录对应 1 个订单。第 21 题则两端都是 1。</li>
+</ul>
+<p><strong>用词与得分小技巧</strong></p>
+<ul>
+<li>题干括号里的角色名、判断条件、数量，尽量<strong>原词照抄</strong>，便于逐项核对题干。</li>
+<li>图要「<strong>看得出来</strong>」：线别交叉太多，字别写太小，空间不够就先画大框再补。</li>
+<li>时间紧时的优先级：<strong>元素齐全 &gt; 方向正确 &gt; 布局好看</strong>。写不下的细节（属性、操作）可只写关键 3–5 个。</li>
+<li>用例图 6 分、活动图 7 分、类图 7 分：建议先画参与者、泳道和类，再补 include/extend、判断分支和多重性。</li>
+</ul>
+<p><strong>第 21 题对照示例</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>步骤</th>
+<th>用例图</th>
+<th>活动图（求购）</th>
+<th>类图</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>圈名词动词</td>
+<td>学生、管理员、第三方支付；发布、浏览、购买、求购、管理</td>
+<td>买家、平台、卖家；匹配、推送、同意、购买</td>
+<td>用户、学生、管理员、物品、订单、支付记录</td>
+</tr>
+<tr class="even">
+<td>题干信号</td>
+<td>「通过第三方支付」→ 外部参与者连「支付」。「收到货后确认收货，通过第三方支付」→ 确认收货必含支付</td>
+<td>有无匹配、卖家是否同意、买家是否购买 → 三个判断菱形</td>
+<td>「学生、管理员」都是用户 → 泛化。「订单—支付记录」同生灭 → 组合</td>
+</tr>
+<tr class="odd">
+<td>对应配图</td>
+<td><a href="#q21-use-case">§21.1</a></td>
+<td><a href="#q21-activity">§21.2</a></td>
+<td><a href="#q21-class">§21.3</a></td>
+</tr>
+</tbody>
+</table>
+<p><a id="q21"></a></p>
+<h2 id="案例分析参考--校园二手交易平台学习通第-21-题">案例分析参考 · 校园二手交易平台（学习通第 21 题）</h2>
+<p><strong>题干</strong>：学生发布、浏览和购买二手物品，也可发布求购。管理员管理用户、违规物品和交易统计。购买后选交易时间和地点，收到货后确认收货，通过第三方支付。求购流程按商品名称匹配，由平台向卖家推送，卖家同意后向买家推送商品。</p>
+<p><strong>三问</strong>：画用例图（6 分）、求购活动图（7 分）和核心类图（7 分）。配图来自学习通「正确答案」。</p>
+<p><a id="q21-use-case"></a></p>
+<h3 id="211-用例图">21.1 用例图</h3>
+<p><strong>三个参与者</strong>：学生用户、平台管理员、第三方支付平台。第三方支付平台连接「支付」。</p>
+<table>
+<thead>
+<tr class="header">
+<th>关系</th>
+<th>官方图的箭头方向</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>«include»</td>
+<td>确认收货 → 支付；购买物品 → 选择交易时间和地点</td>
+</tr>
+<tr class="even">
+<td>«extend»</td>
+<td>确认收货 → 购买物品；查看物品详情 → 浏览／搜索物品</td>
+</tr>
+</tbody>
+</table>
+<p><img src="配图/uml-use-case.png" alt="学习通第 21 题官方用例图" /></p>
+<p><a id="q21-activity"></a></p>
+<h3 id="212-求购活动图">21.2 求购活动图</h3>
+<p><strong>三个泳道</strong>：学生（买家）、平台、学生（卖家）。<strong>三个判断</strong>：有无匹配商品、卖家是否同意推送、买家是否购买。三条否分支进入终点。买家选择购买时，先确认购买再结束。</p>
+<p><img src="配图/uml-activity.png" alt="学习通第 21 题官方求购活动图" /></p>
+<p><a id="q21-class"></a></p>
+<h3 id="213-核心类图">21.3 核心类图</h3>
+<p><strong>先画类和关系</strong>：学生、平台管理员继承用户。学生发布求购信息和二手物品，平台管理员关联下架的二手物品。官方图还包括身份认证记录和推送记录。二手物品与订单为 <strong>1 对 1</strong>，订单与支付记录为 <strong>1 对 1 的组合</strong>，实心菱形在订单端。</p>
+<p><img src="配图/uml-class.png" alt="学习通第 21 题官方核心类图" /></p>
+<p><a id="q22"></a></p>
+<h2 id="论述参考--软件过程模式与个人项目学习通第-22-题">论述参考 · 软件过程模式与个人项目（学习通第 22 题）</h2>
+<p><a id="q22-definitions"></a></p>
+<h3 id="221-两项定义">22.1 两项定义</h3>
+<ul>
+<li><strong>软件过程</strong>是从软件项目需求定义开始直至软件经使用后废弃为止，跨越整个软件生存期的系统开发、运行和维护等全部活动及相关项的总和。课件 p.7。</li>
+<li><strong>软件过程模式</strong>从成功或失败的软件开发实践中总结而成，是软件过程中生命周期、人员、方法、产品四大类要素的有机关联整体。课件 p.21–22。</li>
+</ul>
+<p><a id="q22-project"></a></p>
+<h3 id="222-结合一种模式分析运河志">22.2 结合一种模式分析「运河志」</h3>
+<p><strong>先点明一种过程模式，再把过程理论和个人项目对应起来。</strong> 可从 AP（敏捷过程）的角度分析「运河志」：我负责可视化页面集成和交付，先完成可单独验证的视图，再整合为可演示的课程设计首页。AP 相关课件 p.258–279。</p>
+<table>
+<thead>
+<tr class="header">
+<th>要素</th>
+<th>项目事实与复盘</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>生命周期</strong> · 小步实现</td>
+<td>先分别完成统计图、关系图和地图，再集成到首页，最后检查构建和演示。分步验证缩小了集成问题的排查范围。下次在早期就把 WebGL 支持列入验收。</td>
+</tr>
+<tr class="even">
+<td><strong>人员</strong> · 协作交付</td>
+<td>数据整理维护名称、分类和坐标，页面开发使用同一份数据，演示检查核对图表筛选后的地图和名录。职责清楚，修改遗产点时容易定位。</td>
+</tr>
+<tr class="odd">
+<td><strong>方法</strong> · 持续验证</td>
+<td>用 React 集成页面，用 G2、G6、L7 分别做统计图、关系图和地图。三种视图共用转换后的数据，点击柱形可以联动地图和名录。通过构建和点选检查验证主流程。</td>
+</tr>
+<tr class="even">
+<td><strong>产品</strong> · 可运行软件优先</td>
+<td>交付六个实验页面、可交互首页、遗产点数据、源代码、构建版和报告。README 记录运行命令和地图要求。下次补上分类联动和地图运行条件的验收记录。</td>
+</tr>
+</tbody>
+</table>
+<p><a id="answers"></a></p>
+<h2 id="学习通期末练习题--第-120-题答案">学习通期末练习题 · 第 1–20 题答案</h2>
+<p><strong>按原题号速查</strong>　1–5　C A B D A　｜　6–10　C B B D B　｜　11–15　对 对 对 错 对　｜　16–20　错 对 错 对 错</p>
+<p>题号及答案沿用原资料。选项顺序或题干改变时，按下表理由判断。</p>
+<table>
+<thead>
+<tr class="header">
+<th>题号</th>
+<th>答案</th>
+<th>理由</th>
+<th>课件</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>C</td>
+<td>软件工程阶段形成工程化的原则、方法和标准，软件危机有所缓解。</td>
+<td>p.5</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>A</td>
+<td>瀑布模型较适合需求清晰稳定的项目。</td>
+<td>p.11–12</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>B</td>
+<td>AI 擅长生成重复模板和补全代码，需求澄清、价值排序、架构仍需人决策。</td>
+<td>p.407、415–416、432</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>D</td>
+<td>RUP 纵轴是核心工作流。</td>
+<td>p.54–60</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>A</td>
+<td>分析设计涉及构架设计师、设计员、数据库设计员等。</td>
+<td>p.65</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td>C</td>
+<td>构建以最初操作性能里程碑结束。</td>
+<td>p.85</td>
+</tr>
+<tr class="odd">
+<td>7</td>
+<td>B</td>
+<td>响应变化提倡灵活可塑计划。</td>
+<td>p.163–165</td>
+</tr>
+<tr class="even">
+<td>8</td>
+<td>B</td>
+<td>先基线化、后冻结是 MP 的做法。</td>
+<td>p.300、343</td>
+</tr>
+<tr class="odd">
+<td>9</td>
+<td>D</td>
+<td>MP 是构想、计划、开发、稳定、发布五阶段。</td>
+<td>p.285</td>
+</tr>
+<tr class="even">
+<td>10</td>
+<td>B</td>
+<td>CI/CD、自动化和协作使交付更快速稳定。</td>
+<td>p.386、388、391、393</td>
+</tr>
+<tr class="odd">
+<td>11</td>
+<td>对</td>
+<td>软件过程覆盖从需求定义至使用后废弃的整个生存期。</td>
+<td>p.7</td>
+</tr>
+<tr class="even">
+<td>12</td>
+<td>对</td>
+<td>每轮<strong>可能</strong>涉及 6 个核心过程工作流，加上 3 个支持工作流，最多可能涉及 9 个。</td>
+<td>p.57、59–60</td>
+</tr>
+<tr class="odd">
+<td>13</td>
+<td>对</td>
+<td>用例与构架相互影响，课件要求在实践中并行开发。</td>
+<td>p.104</td>
+</tr>
+<tr class="even">
+<td>14</td>
+<td>错</td>
+<td>敏捷把客户合作置于合同谈判之前。</td>
+<td>p.160–162</td>
+</tr>
+<tr class="odd">
+<td>15</td>
+<td>对</td>
+<td>一个月的 Sprint，Sprint Planning（计划会）最多 <strong>8 小时</strong>。</td>
+<td>p.242</td>
+</tr>
+<tr class="even">
+<td>16</td>
+<td>错</td>
+<td>Sprint 目标过时，只有产品负责人有权取消。</td>
+<td>p.241</td>
+</tr>
+<tr class="odd">
+<td>17</td>
+<td>对</td>
+<td>前景是对项目要解决问题的开放性描述，代表远景目标。</td>
+<td>p.286</td>
+</tr>
+<tr class="even">
+<td>18</td>
+<td>错</td>
+<td>RUP 强调每次迭代解决最突出的风险。MP 使用成熟的风险管理模型，用概率／影响矩阵评级，为高优先级风险制定应对方案。课件指出两种做法可以互补。</td>
+<td>p.59、294</td>
+</tr>
+<tr class="odd">
+<td>19</td>
+<td>对</td>
+<td>AP 和 MP 都用“近期写细、远期写粗”的计划保持灵活性。AP 课件举例说明，未来两周明确要完成的任务，未来三个月大致了解要实现的需求，更远期先有个大概方向。</td>
+<td>p.164–165、299</td>
+</tr>
+<tr class="even">
+<td>20</td>
+<td>错</td>
+<td>最小三人团队中产品经理兼测试和用户体验，开发人员专职开发。</td>
+<td>p.318–320</td>
+</tr>
+</tbody>
+</table>
+<p><a id="slide-lookup"></a></p>
+<h2 id="课件图表速查">课件图表速查</h2>
+<table>
+<thead>
+<tr class="header">
+<th>题干关键词</th>
+<th>资料入口</th>
+<th>课件原页</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>并行增量、风险更大的增量</td>
+<td><a href="#models">生命周期模型</a></td>
+<td>p.14 普通增量，p.15 总体设计后并行，p.16 重叠推进的风险</td>
+</tr>
+<tr class="even">
+<td>用例贯穿分析、设计和代码</td>
+<td><a href="#rup-tailoring">RUP 方法</a></td>
+<td>p.38–42 成绩系统，p.101–102 工作流追踪，p.105–108 二手书构架，p.453 UML 总图</td>
+</tr>
+<tr class="odd">
+<td>RUP 工作流强度、角色、工件</td>
+<td><a href="#rup-workflows">工作流</a></td>
+<td>p.54 二维全图、p.58 强度，p.94–95 子角色，p.115–123 九套工件</td>
+</tr>
+<tr class="even">
+<td>RUP 二手书平台剪裁</td>
+<td><a href="#rup-tailoring">实施</a></td>
+<td>p.140–141 排期，p.142 精化第 1 轮，p.143 角色，p.144 工件</td>
+</tr>
+<tr class="odd">
+<td>XP 验收和迭代</td>
+<td><a href="#xp">XP</a></td>
+<td>p.201 前置条件、p.202–203 操作与预期，p.219 项目流程、p.221 迭代流程、p.222 反馈周期</td>
+</tr>
+<tr class="even">
+<td>Scrum 待办、估点、白板</td>
+<td><a href="#scrum">Scrum</a></td>
+<td>p.231 排序、p.234 估点、p.237 Sprint 待办，p.253 流程、p.254 白板、p.255 燃尽图</td>
+</tr>
+<tr class="odd">
+<td>MP 完整交付物、角色、兼任</td>
+<td><a href="#mp-life">五阶段</a> · <a href="#mp-team">角色</a></td>
+<td>p.289–290 交付物，p.312 产品管理、程序管理、开发，p.313 测试、用户体验、发布管理，p.320 兼任矩阵及三人方案</td>
+</tr>
+<tr class="even">
+<td>均衡矩阵、IE 固定哪项</td>
+<td><a href="#mp-method">MP 方法</a></td>
+<td>p.356 三角形、p.357 矩阵、p.358 六种排法、p.384 IE 固定进度</td>
+</tr>
+<tr class="odd">
+<td>IE 目标、里程碑、缺陷</td>
+<td><a href="#mp-method">IE 案例</a></td>
+<td>p.307 Beta 2 延期，p.365–366 IE5.0 阶段，p.374 IE4.0 前景及范围，p.376–381 规格和缺陷</td>
+</tr>
+<tr class="even">
+<td>DevOps 平台和效果</td>
+<td><a href="#devops">DevOps</a></td>
+<td>p.391–392 自动化与反馈示例，p.393 GitHub、p.394–398 平台，p.399–400 企业指标</td>
+</tr>
+<tr class="odd">
+<td>AI 提示词、缺陷、日志评分</td>
+<td><a href="#ai-limits">AI 实践</a></td>
+<td>p.409 提示词例，p.418 支付日志，p.422 实验周表，p.427 日志字段、p.428 评分，p.438 进阶技巧</td>
+</tr>
+<tr class="even">
+<td>UML 网上书店</td>
+<td><a href="#uml-bookstore">两套 UML 案例</a></td>
+<td>p.457 背景、p.458 总用例、p.459 详细用例、p.463 购书活动、p.471 核心类图</td>
+</tr>
+<tr class="odd">
+<td>UML 消息、状态、接口和节点</td>
+<td><a href="#uml-other">其他 UML 图</a></td>
+<td>p.473 消息图例、p.479–480 顺序/协作互转、p.485 订单状态、p.488 接口、p.491–492 节点与连线</td>
+</tr>
+</tbody>
+</table>
+<p><a id="sources"></a></p>
+<h2 id="课件覆盖索引">课件覆盖索引</h2>
+<p>课件共 495 张。按页段查原图、表格和案例。</p>
+<table>
+<thead>
+<tr class="header">
+<th>原课件范围</th>
+<th>内容</th>
+<th>文档入口</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>p.1–10</td>
+<td>扉页、产业演变、软件过程定义</td>
+<td><a href="#industry">产业演进</a></td>
+</tr>
+<tr class="even">
+<td>p.11–23</td>
+<td>生命周期模型、局限、过程模式与四要素</td>
+<td><a href="#models">生命周期模型</a></td>
+</tr>
+<tr class="odd">
+<td>p.24–32</td>
+<td>AI 使用与过程必要性、作业系统案例</td>
+<td><a href="#chapter1">第 1 章</a></td>
+</tr>
+<tr class="even">
+<td>p.33–51</td>
+<td>RUP 概述、用例、构架、迭代与增量</td>
+<td><a href="#rup-terms">RUP 术语</a></td>
+</tr>
+<tr class="odd">
+<td>p.52–78</td>
+<td>二维结构、六类过程和三类支持工作流</td>
+<td><a href="#rup-workflows">工作流</a></td>
+</tr>
+<tr class="even">
+<td>p.79–90</td>
+<td>动态结构、四阶段和里程碑</td>
+<td><a href="#rup-phases">阶段与里程碑</a></td>
+</tr>
+<tr class="odd">
+<td>p.91–128</td>
+<td>角色、方法工具、工件与四要素关系</td>
+<td><a href="#rup-tailoring">RUP 实施</a></td>
+</tr>
+<tr class="even">
+<td>p.129–144</td>
+<td>特点、局限、剪裁、实施与二手书案例</td>
+<td><a href="#rup-tailoring">RUP 实施</a></td>
+</tr>
+<tr class="odd">
+<td>p.145–184</td>
+<td>敏捷概述、四项价值观与十二条原则</td>
+<td><a href="#agile">敏捷宣言</a></td>
+</tr>
+<tr class="even">
+<td>p.185–224</td>
+<td>XP 价值观、实践与流程</td>
+<td><a href="#xp">XP</a></td>
+</tr>
+<tr class="odd">
+<td>p.225–255</td>
+<td>Scrum 框架、工件、事件、角色与工具</td>
+<td><a href="#scrum">Scrum</a></td>
+</tr>
+<tr class="even">
+<td>p.256–279</td>
+<td>AP 四要素与 RUP 对比</td>
+<td><a href="#ap-rup">AP 与 RUP</a></td>
+</tr>
+<tr class="odd">
+<td>p.280–307</td>
+<td>MSF/MP、五阶段、术语、十三条原则</td>
+<td><a href="#mp-life">MP 生命周期</a></td>
+</tr>
+<tr class="even">
+<td>p.308–340</td>
+<td>MP 角色、合并、组织、组队与激励</td>
+<td><a href="#mp-team">MP 人员</a></td>
+</tr>
+<tr class="odd">
+<td>p.341–384</td>
+<td>方法、产品、均衡矩阵、IE 案例</td>
+<td><a href="#mp-method">MP 方法与案例</a></td>
+</tr>
+<tr class="even">
+<td>p.385–400</td>
+<td>DevOps 定义、协作、自动化、案例和工具</td>
+<td><a href="#devops">DevOps</a></td>
+</tr>
+<tr class="odd">
+<td>p.401–439</td>
+<td>AI 理论、提示词、十项实践、实验与反思</td>
+<td><a href="#chapter5">AI 辅助</a></td>
+</tr>
+<tr class="even">
+<td>p.440–471</td>
+<td>UML 总览、用例、活动、类图与示例</td>
+<td><a href="#uml">UML 建模</a></td>
+</tr>
+<tr class="odd">
+<td>p.472–495</td>
+<td>顺序、协作、状态、构件、部署图</td>
+<td><a href="#uml-other">其他 UML 图</a></td>
+</tr>
+</tbody>
+</table>
+</body></html>
